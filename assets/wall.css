@@ -625,3 +625,13 @@ p{margin:0 0 14px}
 .guide .gc a::after{right:8px!important}
 .guide .gh{padding:10px 14px!important;font-size:20px!important}
 .guide .gh .ghd{font-size:12.5px!important;margin-top:3px!important}
+/* yellow ads with gray highlights */
+.break.side.yel{background:#FFC72C!important}
+.break.side.yel .tx{background:linear-gradient(120deg,#FFC72C,#FFD95A 60%,#F2B705)!important;color:#2F3640}
+.break.side.yel .tx small{color:#4A5560!important}
+.break.side.yel .tx h2{color:#2F3640!important}
+.break.side.yel .tx p,.break.side.yel .tx li,.break.side.yel .tx .fine{color:#3A424C!important}
+.break.side.yel .tx li::before,.break.side.yel .tx li::marker{color:#4A5560!important}
+.break.side.yel .tx .btn.y{background:#3A424C!important;color:#FFC72C!important;border-color:#3A424C!important}
+.break.side.yel .tx .btn.w{background:#fff!important;color:#3A424C!important;border:2px solid #3A424C!important}
+.break.side.yel .adribbon{background:linear-gradient(90deg,#3A424C,#5E6873 50%,#3A424C)!important;color:#FFC72C!important}
