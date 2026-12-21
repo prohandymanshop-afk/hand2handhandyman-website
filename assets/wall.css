@@ -499,3 +499,4 @@ p{margin:0 0 14px}
 @media(max-width:900px){.getlist ul{grid-template-columns:1fr}}
 .adban{display:block;margin:0 0 30px;transition:transform .2s}.adban img{width:100%;height:auto;display:block;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
 .adban:hover{transform:translateY(-3px)}
+.adban img{clip-path:none;border-radius:10px;box-shadow:0 10px 26px rgba(10,61,145,.25)}
