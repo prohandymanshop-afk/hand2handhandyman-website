@@ -605,3 +605,4 @@ p{margin:0 0 14px}
 .adribbon{position:absolute;top:0;left:0;right:0;z-index:3;text-align:center;padding:9px 12px;background:linear-gradient(90deg,#FFC72C,#FFD95A 50%,#FFC72C);color:#0A3D91;font:800 15px/1.2 'Barlow Condensed',Arial;letter-spacing:1.5px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
 .break.side:has(.adribbon) .tx{padding-top:56px}
 .break.side:has(.adribbon) .brimg{margin-top:40px}
+.ms.fit img{object-fit:contain!important;background:linear-gradient(145deg,#1668E3,#0A3D91)}
