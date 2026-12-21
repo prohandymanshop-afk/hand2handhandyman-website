@@ -480,3 +480,4 @@ p{margin:0 0 14px}
 .tier ul{list-style:none;padding:0;margin:0 0 14px;font-size:15px;flex:1}.tier li{padding:5px 0;border-top:1px solid rgba(94,104,115,.25)}
 .tier .btn{min-height:44px;font-size:17px}
 @media(max-width:900px){.tiers{grid-template-columns:1fr;gap:20px}}
+.tiers{margin-top:18px}.tier .btn{white-space:nowrap;font-size:15px;padding:0 12px}
