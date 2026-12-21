@@ -451,3 +451,18 @@ p{margin:0 0 14px}
 .fad-t p{font-size:16px;margin:0 0 14px}.fad-r{display:flex;gap:10px;flex-wrap:wrap}.fad-r .btn{min-height:44px;font-size:16px}
 @media(max-width:900px){.fj{grid-template-columns:1fr 1fr}.fad{grid-template-columns:1fr;clip-path:none}.fad img{height:220px;min-height:0}.fad-t{padding:18px}.fad-r .btn{flex:1}}
 .fad img{height:300px!important;min-height:0!important}.fad{align-items:center}@media(max-width:900px){.fad img{height:220px!important}}
+.smap-m{background:#E9ECEF;z-index:0}.leaflet-container{font-family:Barlow,sans-serif}
+/* v35 home care plan */
+.plan-hero{background:linear-gradient(120deg,#0A3D91,#1668E3 70%,#5E6873);color:#fff;padding:22px 26px;margin:0 0 26px;clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%)}
+.plan-hero small{font:800 14px 'Barlow Condensed';letter-spacing:3px;text-transform:uppercase;color:#FFC72C}
+.plan-hero b{display:block;font:800 clamp(52px,6vw,80px)/1 'Barlow Condensed'}.plan-hero b span{font-size:.4em;opacity:.85}
+.plan-hero p{margin:4px 0 14px;font-size:18px}.plan-r{display:flex;gap:10px;flex-wrap:wrap}
+.flow div{font-size:15px}
+.planbar{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:10px 16px;background:linear-gradient(100deg,#FFC72C,#FFD95C);color:#0A3D91;text-decoration:none;font:800 17px 'Barlow Condensed';letter-spacing:.5px;text-transform:uppercase;text-align:center}
+.planbar i{font-style:normal;background:#0A3D91;color:#fff;padding:4px 12px;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.planbar:hover{filter:brightness(1.04)}
+.plan-ad{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;margin:0 0 40px;padding:22px 26px;background:#F1F3F5;border-left:6px solid #FFC72C;clip-path:polygon(0 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+.plan-ad small{font:800 13px 'Barlow Condensed';letter-spacing:2px;text-transform:uppercase;color:#5E6873}
+.plan-ad b{display:block;font:800 clamp(24px,2.6vw,34px)/1.05 'Barlow Condensed';text-transform:uppercase;color:#0A3D91;margin:4px 0}
+.plan-ad p{margin:0;font-size:16px;color:var(--mut)}
+@media(max-width:900px){.plan-ad{grid-template-columns:1fr;clip-path:none}.plan-ad .btn{width:100%}.planbar{font-size:15px}}
