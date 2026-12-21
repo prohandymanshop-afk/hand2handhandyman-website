@@ -533,3 +533,10 @@ p{margin:0 0 14px}
 .tier li b,.tier.cert li b{display:inline;font:inherit;font-weight:700;margin:0;text-align:left;text-shadow:none;color:#FFC72C}
 .tier.cert.c-gold li b{color:#0A3D91}
 .vidbox.homevid{max-width:1100px;margin:22px auto 8px;padding:0 4vw}
+/* channel guide: fuller, tighter */
+.guide{margin-top:18px}
+.guide .gh{padding:14px 16px}
+.guide .gh .ghd{display:block;font:500 14px/1.3 'Barlow',Arial,sans-serif;text-transform:none;font-style:normal;letter-spacing:0;margin-top:6px;opacity:.95}
+.guide .gc a{padding:12px 14px;gap:4px}
+.guide .gc a small{font-size:14.5px;line-height:1.4;color:#3d4a57}
+@media(max-width:900px){.guide .gc a{flex-basis:100%;padding:11px 14px}}
