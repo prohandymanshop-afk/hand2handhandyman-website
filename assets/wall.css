@@ -540,3 +540,5 @@ p{margin:0 0 14px}
 .guide .gc a{padding:12px 14px;gap:4px}
 .guide .gc a small{font-size:14.5px;line-height:1.4;color:#3d4a57}
 @media(max-width:900px){.guide .gc a{flex-basis:100%;padding:11px 14px}}
+.guide .gc a{padding-right:46px!important}
+@media(max-width:900px){.guide .gc{gap:6px!important}.guide .gc a{margin-top:0!important;margin-bottom:0!important}.guide .gr{margin-bottom:8px!important}}
