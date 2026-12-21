@@ -18,3 +18,21 @@ if(lb){
   lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('on')});
 }
 }
+/* ad banners: tap to enlarge, then call or open the plan */
+(function(){
+  var css=document.createElement('style');
+  css.textContent='.adlb{position:fixed;inset:0;z-index:100000;background:rgba(10,30,70,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;gap:14px}.adlb img{max-width:min(100%,1200px);max-height:72vh;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.5)}.adlb .r{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.adlb a{display:inline-flex;align-items:center;min-height:52px;padding:0 22px;border-radius:8px;font:800 19px "Barlow Condensed",sans-serif;letter-spacing:1px;text-transform:uppercase;text-decoration:none}.adlb .c{background:linear-gradient(100deg,#FFC72C,#FFD95C);color:#0A3D91}.adlb .p{background:#fff;color:#0A3D91}.adlb .x{position:absolute;top:12px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#0A3D91;font-size:30px;cursor:pointer}';
+  document.head.appendChild(css);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a.adban'); if(!a) return;
+    e.preventDefault();
+    var img=a.querySelector('img'); var src=img.currentSrc||img.src;
+    var ov=document.createElement('div'); ov.className='adlb'; ov.setAttribute('role','dialog'); ov.setAttribute('aria-label',img.alt);
+    ov.innerHTML='<button class="x" aria-label="Close">&times;</button><img alt=""><div class="r"><a class="c" href="tel:+12818278048">📞 Call 281-827-8048</a><a class="p" href="home-care-plan.html#join">Sign up for the plan →</a><a class="p" href="home-care-plan.html">See the plans</a></div>';
+    ov.querySelector('img').src=src; ov.querySelector('img').alt=img.alt;
+    function close(){ov.remove();document.body.style.overflow=''}
+    ov.addEventListener('click',function(ev){if(ev.target===ov||ev.target.classList.contains('x'))close()});
+    document.addEventListener('keydown',function k(ev){if(ev.key==='Escape'){close();document.removeEventListener('keydown',k)}});
+    document.body.appendChild(ov); document.body.style.overflow='hidden';
+  });
+})();

@@ -500,3 +500,6 @@ p{margin:0 0 14px}
 .adban{display:block;margin:0 0 30px;transition:transform .2s}.adban img{width:100%;height:auto;display:block;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
 .adban:hover{transform:translateY(-3px)}
 .adban img{clip-path:none;border-radius:10px;box-shadow:0 10px 26px rgba(10,61,145,.25)}
+.adwrap{max-width:1100px;margin:24px auto 10px;padding:0 20px}
+.media .ms img[src*="ad-"]{object-fit:contain;background:linear-gradient(160deg,#0A3D91,#1668E3)}
+.adwrap{max-width:1300px}.split .body .adban{margin-left:-3vw;margin-right:-3vw}@media(max-width:900px){.split .body .adban{margin-left:-12px;margin-right:-12px}.adwrap{padding:0 8px}}
