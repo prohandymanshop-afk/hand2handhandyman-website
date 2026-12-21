@@ -596,3 +596,8 @@ p{margin:0 0 14px}
 .pp b{display:block;font:800 19px 'Barlow Condensed',Arial;text-transform:uppercase;letter-spacing:.5px;color:#FFC72C}
 .pp strong{display:block;font:800 44px/1.05 'Barlow Condensed',Arial;margin:4px 0 6px}.pp strong span{font-size:.42em;opacity:.9}
 .pp p{margin:0;font-size:14px;line-height:1.35;color:#eef4ff}.pp-f{font-size:14px;color:#3d4a57;margin-top:10px}
+.pfac{margin:16px 0 6px;border-radius:14px;border:2px solid #0A3D91;overflow:hidden;background:#fff;box-shadow:0 6px 18px rgba(10,61,145,.14)}
+.pfac h3{margin:0;padding:12px 14px;background:linear-gradient(120deg,#0A3D91,#1668E3 60%,#18A0E8);color:#fff;font:800 22px 'Barlow Condensed',Arial;text-transform:uppercase}
+.pf-g{display:grid;grid-template-columns:1fr 1fr;gap:0}@media(max-width:600px){.pf-g{grid-template-columns:1fr}}
+.pf-g>div{padding:10px 14px;border-top:1px solid #dde6f2}.pf-g>div:nth-child(4n+1),.pf-g>div:nth-child(4n+2){background:#f5f9ff}
+.pf-g b{display:block;color:#0A3D91}.pf-g span{font-size:14px;line-height:1.35;color:#3d4a57}
