@@ -469,3 +469,4 @@ p{margin:0 0 14px}
 /* v36 job videos */
 .vidbox{margin:0 0 40px}.vidbox video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#0A3D91;clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
 #plan .vidbox{max-width:900px;margin:20px 0 0}
+.vidbox{margin:0 0 28px}.vidbox .eyebrow{margin-bottom:6px}
