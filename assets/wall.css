@@ -425,3 +425,16 @@ p{margin:0 0 14px}
 .op-in{animation:none!important}
 .open{background:#0A3D91 url('../images/h2h-tile-floor-2-demo-hammer.jpg') center top/cover no-repeat}
 @media(max-width:900px){.open{background-size:100% 300px}.open::after{top:265px!important}}
+/* v33 service map: real map + compact area chips */
+.smap{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin-top:20px;align-items:stretch}
+.smap-m{width:100%;height:340px;border:0;clip-path:polygon(18px 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+.smap-i{display:flex;flex-direction:column;gap:6px}
+.smap-i small{font-size:13px;letter-spacing:3px;color:#5E6873;text-transform:uppercase}
+.smap-i b{font:800 22px/1.1 'Barlow Condensed';text-transform:uppercase;color:#0A3D91}
+.smap-i p{margin:0;font-size:15px;color:var(--mut)}
+.smap-c{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.smap-c a{font:700 13px 'Barlow Condensed';letter-spacing:1px;text-transform:uppercase;text-decoration:none;color:#0A3D91;background:#F1F3F5;border-left:3px solid #1668E3;padding:4px 9px;clip-path:polygon(5px 0,100% 0,calc(100% - 5px) 100%,0 100%)}
+.smap-c a:nth-child(even){border-left-color:#8A949F}
+.smap-c a:hover{background:#0A3D91;color:#fff}
+.smap-i .btn{align-self:flex-start}
+@media(max-width:900px){.smap{grid-template-columns:1fr}.smap-m{height:240px}}
