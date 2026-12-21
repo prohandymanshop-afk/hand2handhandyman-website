@@ -36,3 +36,11 @@ if(lb){
     document.body.appendChild(ov); document.body.style.overflow='hidden';
   });
 })();
+;(function(){document.querySelectorAll('section.vidbox').forEach(function(b){var v=b.querySelector('video');if(!v||b.dataset.ad)return;b.dataset.ad=1;
+var r=document.createElement('div');r.className='vribbon';r.textContent='HAND 2 HAND HANDYMAN · SEE OUR CREW AT WORK · 281-827-8048';b.insertBefore(r,b.firstChild);
+var w=document.createElement('div');w.className='vwrap';v.parentNode.insertBefore(w,v);w.appendChild(v);
+var s=document.createElement('button');s.className='snd';s.type='button';s.textContent='🔊 TAP FOR SOUND';w.appendChild(s);
+function on(){v.muted=false;v.volume=1;v.currentTime=0;v.play();s.textContent='🔊 SOUND ON';s.classList.add('on')}
+s.onclick=function(e){e.stopPropagation();if(v.muted)on();else{v.muted=true;s.textContent='🔇 TAP FOR SOUND';s.classList.remove('on')}};
+v.addEventListener('click',function(){if(v.muted)on()});
+var c=document.createElement('div');c.className='vcta';c.innerHTML='Veteran-owned · Bonded &amp; insured <a href="tel:+12818278048">Call 281-827-8048</a><a href="book-online.html">Send photos for a price</a>';b.appendChild(c);});})();
