@@ -421,3 +421,7 @@ p{margin:0 0 14px}
 .media .ms img:nth-child(4){animation-delay:14s}
 @keyframes msfade{0%{opacity:0}6%{opacity:1}25%{opacity:1}31%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.media .ms img{animation:none}.media .ms img:first-child{opacity:1}}
+/* v32: opening shows right away, no blank blue on load */
+.op-in{animation:none!important}
+.open{background:#0A3D91 url('../images/h2h-tile-floor-2-demo-hammer.jpg') center top/cover no-repeat}
+@media(max-width:900px){.open{background-size:100% 300px}.open::after{top:265px!important}}
