@@ -503,3 +503,4 @@ p{margin:0 0 14px}
 .adwrap{max-width:1100px;margin:24px auto 10px;padding:0 20px}
 .media .ms img[src*="ad-"]{object-fit:contain;background:linear-gradient(160deg,#0A3D91,#1668E3)}
 .adwrap{max-width:1300px}.split .body .adban{margin-left:-3vw;margin-right:-3vw}@media(max-width:900px){.split .body .adban{margin-left:-12px;margin-right:-12px}.adwrap{padding:0 8px}}
+.media.adtop .cap{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;padding:0!important}
