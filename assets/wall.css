@@ -470,3 +470,13 @@ p{margin:0 0 14px}
 .vidbox{margin:0 0 40px}.vidbox video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#0A3D91;clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
 #plan .vidbox{max-width:900px;margin:20px 0 0}
 .vidbox{margin:0 0 28px}.vidbox .eyebrow{margin-bottom:6px}
+/* v37 plan tiers */
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 26px}
+.tier{position:relative;padding:20px 18px;background:#F1F3F5;border-top:5px solid #8A949F;display:flex;flex-direction:column}
+.tier.pop{background:linear-gradient(140deg,#0A3D91,#1668E3 75%,#5E6873);color:#fff;border-top-color:#FFC72C}
+.tier em{position:absolute;top:-14px;right:12px;font:800 12px 'Barlow Condensed';letter-spacing:2px;text-transform:uppercase;font-style:normal;background:#FFC72C;color:#0A3D91;padding:4px 10px}
+.tier small{font:800 15px 'Barlow Condensed';letter-spacing:3px;text-transform:uppercase;color:#5E6873}.tier.pop small{color:#FFC72C}
+.tier b{display:block;font:800 46px/1 'Barlow Condensed';color:#0A3D91;margin:6px 0 10px}.tier.pop b{color:#fff}.tier b span{font-size:.4em;opacity:.8}
+.tier ul{list-style:none;padding:0;margin:0 0 14px;font-size:15px;flex:1}.tier li{padding:5px 0;border-top:1px solid rgba(94,104,115,.25)}
+.tier .btn{min-height:44px;font-size:17px}
+@media(max-width:900px){.tiers{grid-template-columns:1fr;gap:20px}}
