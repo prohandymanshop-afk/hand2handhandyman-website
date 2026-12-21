@@ -559,3 +559,13 @@ p{margin:0 0 14px}
 .rows a.wt b{font:800 28px/1.05 'Barlow Condensed',Arial,sans-serif!important;text-transform:uppercase;letter-spacing:.3px;text-shadow:0 2px 0 rgba(0,0,0,.45),0 4px 14px rgba(0,0,0,.6)}
 .rows a.wt span{display:inline-block!important;align-self:flex-start;background:#FFC72C;color:#0A3D91!important;padding:3px 10px;border-radius:4px;letter-spacing:1.5px;margin-bottom:8px}
 @media(max-width:900px){.rows a.wt{min-height:190px}.rows a.wt b{font-size:25px!important}}
+/* pool chemical balance chart */
+.pchart{margin:16px 0 22px;border-radius:16px;overflow:hidden;box-shadow:0 8px 24px rgba(10,61,145,.18);border:2px solid #0A3D91;background:#fff}
+.pch-h{background:linear-gradient(120deg,#0A3D91,#1668E3 60%,#18A0E8);color:#fff;padding:14px 16px}
+.pch-h b{display:block;font:800 24px/1.1 'Barlow Condensed',Arial,sans-serif;text-transform:uppercase;letter-spacing:.5px}.pch-h span{color:#FFC72C;font-weight:600;font-size:14px}
+.pchart table{width:100%;border-collapse:collapse;font-size:15px}
+.pchart th{background:#E8F1FD;color:#0A3D91;text-align:left;padding:8px 10px;font-weight:800}
+.pchart td{padding:9px 10px;border-top:1px solid #dde6f2;vertical-align:top}
+.pchart td b{color:#0A3D91;white-space:nowrap}
+.pchart tr:nth-child(odd) td{background:#f7faff}
+.pch-f{margin:0;padding:10px 14px;background:linear-gradient(90deg,#FFC72C,#FFD95A);color:#0A3D91;font-weight:700;font-size:14px}
