@@ -643,3 +643,13 @@ p{margin:0 0 14px}
 .adinfo b{font-weight:800}.adinfo a{color:#FFC72C;font-weight:700;text-decoration:none}
 .break.side.yel .adinfo{background:rgba(58,66,76,.1);border-left-color:#3A424C;color:#2F3640}
 .break.side.yel .adinfo a{color:#3A424C}
+/* ads: bigger photo, less colored box */
+.break.side .brimg,.body .break.side .brimg{height:520px!important;clip-path:none!important;position:relative;z-index:1}
+.break.side .tx,.body .break.side .tx{position:relative;z-index:2;margin-top:-200px;padding-top:120px!important;background:linear-gradient(180deg,rgba(10,61,145,0) 0,rgba(10,61,145,.82) 90px,#0A3D91 170px,#1668E3 100%)!important}
+.break.side.yel .tx{background:linear-gradient(180deg,rgba(255,199,44,0) 0,rgba(255,199,44,.85) 90px,#FFC72C 170px,#FFD95A 100%)!important}
+.break.side .tx h2{text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.break.side.yel .tx h2{text-shadow:none}
+.break.side .tx p{margin-bottom:10px}
+@media(min-width:900px){.break.side .brimg,.body .break.side .brimg{height:600px!important}}
+.vidbox{padding-bottom:8px!important}
+.vidbox .vcta{padding-top:8px!important}
