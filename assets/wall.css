@@ -497,3 +497,5 @@ p{margin:0 0 14px}
 .getlist li::before{content:"✓";position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;background:#FFC72C;color:#0A3D91;font-size:13px;display:grid;place-items:center}
 .gl-note{margin:10px 0 0;font-size:14px;opacity:.9}
 @media(max-width:900px){.getlist ul{grid-template-columns:1fr}}
+.adban{display:block;margin:0 0 30px;transition:transform .2s}.adban img{width:100%;height:auto;display:block;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.adban:hover{transform:translateY(-3px)}
