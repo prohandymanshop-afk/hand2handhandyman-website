@@ -481,3 +481,11 @@ p{margin:0 0 14px}
 .tier .btn{min-height:44px;font-size:17px}
 @media(max-width:900px){.tiers{grid-template-columns:1fr;gap:20px}}
 .tiers{margin-top:18px}.tier .btn{white-space:nowrap;font-size:15px;padding:0 12px}
+/* v39 plan pitch */
+.pitch{margin:0 0 40px}.pitch h2{margin:4px 0 10px}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.why div{background:#F1F3F5;padding:16px 18px;border-left:5px solid #1668E3}.why div:nth-child(even){border-left-color:#FFC72C}
+.why b{display:block;font:800 20px/1.1 'Barlow Condensed';text-transform:uppercase;color:#0A3D91;margin-bottom:4px}.why span{font-size:15px;color:var(--mut)}
+.who{padding:12px 16px;background:linear-gradient(100deg,#0A3D91,#1668E3);color:#fff;font-size:16px;margin:0 0 14px}
+.pitch-cta{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:900px){.why{grid-template-columns:1fr}.pitch-cta .btn{flex:1}}
