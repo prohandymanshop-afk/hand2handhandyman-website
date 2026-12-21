@@ -13,7 +13,7 @@
     ov.appendChild(im);
     if(cap){var c=document.createElement('div');c.textContent=cap;c.style.cssText='color:#fff;font:700 17px/1.4 sans-serif;margin-top:12px;text-align:center;max-width:720px';ov.appendChild(c);}
     var x=document.createElement('button');x.type='button';x.textContent='\u00d7';x.setAttribute('aria-label','Close');
-    x.style.cssText='position:absolute;top:12px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#1E3A9E;font-size:30px;line-height:1;cursor:pointer';
+    x.style.cssText='position:absolute;top:12px;right:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#1A2C86;font-size:30px;line-height:1;cursor:pointer';
     ov.appendChild(x);
     ov.addEventListener('click',close);
     document.body.appendChild(ov);document.body.style.overflow='hidden';
