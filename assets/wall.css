@@ -530,3 +530,5 @@ p{margin:0 0 14px}
 @media(max-width:900px){.tier.cert.pop{transform:none}}
 .media.adtop .ms img{object-fit:contain;background:linear-gradient(145deg,#1668E3,#0A3D91)}
 .flyerdl{margin:6px 0 4px}
+.tier li b,.tier.cert li b{display:inline;font:inherit;font-weight:700;margin:0;text-align:left;text-shadow:none;color:#FFC72C}
+.tier.cert.c-gold li b{color:#0A3D91}
