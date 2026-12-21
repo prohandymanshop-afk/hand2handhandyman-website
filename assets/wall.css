@@ -438,3 +438,16 @@ p{margin:0 0 14px}
 .smap-c a:hover{background:#0A3D91;color:#fff}
 .smap-i .btn{align-self:flex-start}
 @media(max-width:900px){.smap{grid-template-columns:1fr}.smap-m{height:240px}}
+/* v34 home sign-off: recent jobs + ad */
+.fjobs{max-width:1100px;margin:30px auto 10px;text-align:left}
+.fj{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}
+.fj a{position:relative;aspect-ratio:4/3;background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:flex-end;padding:12px 16px;color:#fff;text-decoration:none;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}
+.fj a::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,61,145,0) 55%,rgba(10,61,145,.9) 100%)}
+.fj b,.fj span{position:relative}.fj b{font:800 19px/1 'Barlow Condensed';text-transform:uppercase}.fj span{font-size:13px}
+.fad{max-width:1100px;margin:16px auto 24px;display:grid;grid-template-columns:minmax(220px,38%) 1fr;background:linear-gradient(120deg,#0A3D91,#1668E3 70%,#5E6873);color:#fff;text-align:left;clip-path:polygon(0 0,100% 0,calc(100% - 22px) 100%,0 100%)}
+.fad img{width:100%;height:100%;min-height:240px;object-fit:cover}
+.fad-t{padding:22px 30px}.fad-t small{font:800 13px 'Barlow Condensed';letter-spacing:2px;text-transform:uppercase;color:#FFC72C}
+.fad-t b{display:block;font:800 clamp(26px,3vw,40px)/1 'Barlow Condensed';text-transform:uppercase;margin:6px 0 8px}
+.fad-t p{font-size:16px;margin:0 0 14px}.fad-r{display:flex;gap:10px;flex-wrap:wrap}.fad-r .btn{min-height:44px;font-size:16px}
+@media(max-width:900px){.fj{grid-template-columns:1fr 1fr}.fad{grid-template-columns:1fr;clip-path:none}.fad img{height:220px;min-height:0}.fad-t{padding:18px}.fad-r .btn{flex:1}}
+.fad img{height:300px!important;min-height:0!important}.fad{align-items:center}@media(max-width:900px){.fad img{height:220px!important}}
