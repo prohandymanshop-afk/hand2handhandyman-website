@@ -554,3 +554,8 @@ p{margin:0 0 14px}
 @media(max-width:900px){.rows a.wt{min-height:150px}.rows a.wt b{font-size:19px}}
 /* shorter Google reviews */
 .gcard p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.rows a.wt{min-height:200px}
+.rows a.wt:after{background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 40%,rgba(6,30,70,.55) 70%,rgba(6,30,70,.85) 100%)}
+.rows a.wt b{font:800 28px/1.05 'Barlow Condensed',Arial,sans-serif!important;text-transform:uppercase;letter-spacing:.3px;text-shadow:0 2px 0 rgba(0,0,0,.45),0 4px 14px rgba(0,0,0,.6)}
+.rows a.wt span{display:inline-block!important;align-self:flex-start;background:#FFC72C;color:#0A3D91!important;padding:3px 10px;border-radius:4px;letter-spacing:1.5px;margin-bottom:8px}
+@media(max-width:900px){.rows a.wt{min-height:190px}.rows a.wt b{font-size:25px!important}}
