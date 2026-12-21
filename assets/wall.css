@@ -504,3 +504,9 @@ p{margin:0 0 14px}
 .media .ms img[src*="ad-"]{object-fit:contain;background:linear-gradient(160deg,#0A3D91,#1668E3)}
 .adwrap{max-width:1300px}.split .body .adban{margin-left:-3vw;margin-right:-3vw}@media(max-width:900px){.split .body .adban{margin-left:-12px;margin-right:-12px}.adwrap{padding:0 8px}}
 .media.adtop .cap{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;padding:0!important}
+/* flag inside the call line, pulled up */
+footer.sign{padding-top:34px}
+.sign .cflag{display:inline-flex;align-items:center;gap:10px;font-size:20px;margin-bottom:2px}
+.sign .cflag .fin{height:46px;width:auto;margin:-10px 0 0}
+.ms.nophoto{background:linear-gradient(135deg,#1668E3,#0a3d91 60%,#062a66)}
+.ms.nophoto .np{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 clamp(26px,5vw,56px)/1.1 'Barlow Condensed';color:#FFC72C;text-transform:uppercase;text-align:center;padding:0 20px 120px}
