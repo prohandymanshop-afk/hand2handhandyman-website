@@ -667,3 +667,9 @@ p{margin:0 0 14px}
 .break.side .adribbon{position:absolute!important;z-index:3}
 .break.side:has(.adribbon) .tx{padding-top:330px!important}
 @media(min-width:900px){.break.side .tx,.body .break.side .tx{padding-top:420px!important}}
+/* ads: whole photo, full width, no crop; text overlaps only the bottom edge */
+.break.side .brimg,.body .break.side .brimg{position:relative!important;inset:auto;display:block;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain;margin-top:56px!important}
+.break.side .tx,.body .break.side .tx{margin-top:-110px!important;padding:96px 18px 16px!important;background:linear-gradient(180deg,rgba(10,61,145,0) 0,rgba(10,61,145,.85) 70px,#0A3D91 110px,#1668E3 100%)!important}
+.break.side.yel .tx{background:linear-gradient(180deg,rgba(255,199,44,0) 0,rgba(255,199,44,.88) 70px,#FFC72C 110px,#FFD95A 100%)!important}
+.break.side:has(.adribbon) .tx{padding-top:96px!important}
+@media(min-width:900px){.break.side .tx,.body .break.side .tx{padding-top:96px!important}.break.side .brimg{max-height:760px!important;object-fit:cover}}
