@@ -653,3 +653,17 @@ p{margin:0 0 14px}
 @media(min-width:900px){.break.side .brimg,.body .break.side .brimg{height:600px!important}}
 .vidbox{padding-bottom:8px!important}
 .vidbox .vcta{padding-top:8px!important}
+/* ads: photo fills the whole ad, text on top, no dead space */
+.break.side,.body .break.side{display:block!important;position:relative!important;overflow:hidden;min-height:0!important}
+.break.side .brimg,.body .break.side .brimg{position:absolute!important;inset:0;width:100%!important;height:100%!important;margin:0!important;object-fit:cover;object-position:center 30%;z-index:0}
+.break.side .tx,.body .break.side .tx{position:relative;z-index:2;margin:0!important;padding:330px 18px 16px!important;background:linear-gradient(180deg,rgba(10,61,145,0) 0,rgba(10,61,145,0) 230px,rgba(10,61,145,.78) 330px,rgba(10,61,145,.92) 100%)!important}
+.break.side.yel .tx{background:linear-gradient(180deg,rgba(255,199,44,0) 0,rgba(255,199,44,0) 230px,rgba(255,199,44,.85) 330px,rgba(255,206,60,.95) 100%)!important}
+.break.side .tx small{margin-bottom:4px}
+.break.side .tx h2{margin:2px 0 6px!important}
+.break.side .tx p{line-height:1.45!important;margin:0 0 8px!important}
+.break.side .tx ul{margin:0 0 10px!important}
+.break.side .tx li{margin:2px 0!important}
+.break.side .tx .fine{margin-top:8px!important}
+.break.side .adribbon{position:absolute!important;z-index:3}
+.break.side:has(.adribbon) .tx{padding-top:330px!important}
+@media(min-width:900px){.break.side .tx,.body .break.side .tx{padding-top:420px!important}}
