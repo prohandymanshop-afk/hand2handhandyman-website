@@ -466,3 +466,6 @@ p{margin:0 0 14px}
 .plan-ad b{display:block;font:800 clamp(24px,2.6vw,34px)/1.05 'Barlow Condensed';text-transform:uppercase;color:#0A3D91;margin:4px 0}
 .plan-ad p{margin:0;font-size:16px;color:var(--mut)}
 @media(max-width:900px){.plan-ad{grid-template-columns:1fr;clip-path:none}.plan-ad .btn{width:100%}.planbar{font-size:15px}}
+/* v36 job videos */
+.vidbox{margin:0 0 40px}.vidbox video{width:100%;aspect-ratio:16/9;object-fit:cover;background:#0A3D91;clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+#plan .vidbox{max-width:900px;margin:20px 0 0}
