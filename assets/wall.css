@@ -506,3 +506,27 @@ p{margin:0 0 14px}
 .media.adtop .cap{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;padding:0!important}
 .ms.nophoto{background:linear-gradient(135deg,#1668E3,#0a3d91 60%,#062a66)}
 .ms.nophoto .np{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 clamp(26px,5vw,56px)/1.1 'Barlow Condensed';color:#FFC72C;text-transform:uppercase;text-align:center;padding:0 20px 120px}
+/* Home Care Plan certificates */
+.tier.cert{padding:16px;border:0;border-radius:16px;color:#fff;background:linear-gradient(145deg,#0A3D91,#1668E3);box-shadow:0 10px 30px rgba(10,61,145,.28)}
+.tier.cert:before{content:"";position:absolute;inset:8px;border:2px solid rgba(255,199,44,.9);border-radius:11px;pointer-events:none;box-shadow:inset 0 0 0 4px rgba(255,255,255,.12),inset 0 0 0 6px rgba(255,199,44,.55)}
+.tier.cert.c-silver{background:linear-gradient(145deg,#1668E3,#0A3D91 55%,#3D6FB8)}
+.tier.cert.pop{background:linear-gradient(145deg,#0A3D91,#1668E3 60%,#0A3D91);transform:scale(1.03)}
+.tier.cert.c-gold{background:linear-gradient(145deg,#B8860B,#FFC72C 45%,#E0A800 70%,#9A6B00);color:#0A3D91}
+.tier.cert.c-gold:before{border-color:#0A3D91;box-shadow:inset 0 0 0 4px rgba(255,255,255,.35),inset 0 0 0 6px rgba(10,61,145,.6)}
+.tier.cert>*{position:relative;padding-left:14px;padding-right:14px}
+.tier.cert .cert-h{font:italic 700 15px Georgia,'Times New Roman',serif;letter-spacing:1px;text-align:center;color:#FFC72C;margin:10px 0 4px}
+.tier.cert.c-gold .cert-h{color:#0A3D91}
+.tier.cert small{display:block;text-align:center;font:800 20px 'Barlow Condensed';letter-spacing:3px;color:#fff}
+.tier.cert.c-gold small{color:#0A3D91}
+.tier.cert b{text-align:center;color:#fff;font-size:58px;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+.tier.cert.c-gold b{color:#0A3D91;text-shadow:0 2px 0 rgba(255,255,255,.5)}
+.tier.cert li{border-top:1px dashed rgba(255,255,255,.35);padding:6px 0 6px 22px;position:relative}
+.tier.cert li:before{content:"★";position:absolute;left:0;color:#FFC72C}
+.tier.cert.c-gold li{border-top-color:rgba(10,61,145,.3)}.tier.cert.c-gold li:before{color:#0A3D91}
+.tier.cert .cseal{align-self:center;width:96px;height:96px;margin:4px auto 14px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle,#0A3D91 55%,#FFC72C 56%,#FFC72C 63%,#B8860B 64%,#FFC72C 72%);box-shadow:0 4px 12px rgba(0,0,0,.25);padding:0}
+.tier.cert .cseal span{font:800 12px/1.05 'Barlow Condensed';text-transform:uppercase;letter-spacing:.5px;color:#FFC72C}
+.tier.cert.c-gold .btn.y{background:#0A3D91;color:#fff}
+.tier.cert em{z-index:2}
+@media(max-width:900px){.tier.cert.pop{transform:none}}
+.media.adtop .ms img{object-fit:contain;background:linear-gradient(145deg,#1668E3,#0A3D91)}
+.flyerdl{margin:6px 0 4px}
