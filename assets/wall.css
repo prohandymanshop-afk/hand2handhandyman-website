@@ -601,3 +601,6 @@ p{margin:0 0 14px}
 .pf-g{display:grid;grid-template-columns:1fr 1fr;gap:0}@media(max-width:600px){.pf-g{grid-template-columns:1fr}}
 .pf-g>div{padding:10px 14px;border-top:1px solid #dde6f2}.pf-g>div:nth-child(4n+1),.pf-g>div:nth-child(4n+2){background:#f5f9ff}
 .pf-g b{display:block;color:#0A3D91}.pf-g span{font-size:14px;line-height:1.35;color:#3d4a57}
+.break.side{position:relative}
+.adribbon{position:absolute;top:0;left:0;right:0;z-index:3;text-align:center;padding:9px 12px;background:linear-gradient(90deg,#FFC72C,#FFD95A 50%,#FFC72C);color:#0A3D91;font:800 15px/1.2 'Barlow Condensed',Arial;letter-spacing:1.5px;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.break.side:has(.adribbon) .tx{padding-top:56px}
