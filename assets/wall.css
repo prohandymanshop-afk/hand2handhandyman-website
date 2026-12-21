@@ -635,3 +635,11 @@ p{margin:0 0 14px}
 .break.side.yel .tx .btn.y{background:#3A424C!important;color:#FFC72C!important;border-color:#3A424C!important}
 .break.side.yel .tx .btn.w{background:#fff!important;color:#3A424C!important;border:2px solid #3A424C!important}
 .break.side.yel .adribbon{background:linear-gradient(90deg,#3A424C,#5E6873 50%,#3A424C)!important;color:#FFC72C!important}
+.adribbon{display:flex!important;align-items:center;justify-content:center;gap:10px}
+.adribbon img{height:38px;width:auto;flex:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.3))}
+.break.side:has(.adribbon) .tx{padding-top:70px!important}
+.break.side:has(.adribbon) .brimg{margin-top:56px!important}
+.adinfo{margin-top:14px;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,.14);border-left:4px solid #FFC72C;color:#fff;font:500 14px/1.5 'Barlow',Arial,sans-serif}
+.adinfo b{font-weight:800}.adinfo a{color:#FFC72C;font-weight:700;text-decoration:none}
+.break.side.yel .adinfo{background:rgba(58,66,76,.1);border-left-color:#3A424C;color:#2F3640}
+.break.side.yel .adinfo a{color:#3A424C}
