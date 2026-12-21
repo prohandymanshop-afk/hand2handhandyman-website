@@ -542,3 +542,15 @@ p{margin:0 0 14px}
 @media(max-width:900px){.guide .gc a{flex-basis:100%;padding:11px 14px}}
 .guide .gc a{padding-right:46px!important}
 @media(max-width:900px){.guide .gc{gap:6px!important}.guide .gc a{margin-top:0!important;margin-bottom:0!important}.guide .gr{margin-bottom:8px!important}}
+/* blog rows: photo is the whole card, words on the photo, same slanted shape */
+.rows a.wt{position:relative;display:flex!important;flex-direction:column;justify-content:flex-end;min-height:170px;padding:18px 56px 18px 24px!important;color:#fff;overflow:hidden;clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%);border:0!important;margin-bottom:12px;background:#0A3D91}
+.rows a.wt .th{position:absolute!important;inset:0;width:100%!important;height:100%!important;clip-path:none!important;z-index:0;transition:transform .4s}
+.rows a.wt:hover .th{transform:scale(1.05)}
+.rows a.wt:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,61,145,.05) 0%,rgba(10,61,145,.55) 45%,rgba(6,42,102,.92) 100%)}
+.rows a.wt span,.rows a.wt b,.rows a.wt i{position:relative;z-index:2;color:#fff!important}
+.rows a.wt span{display:block!important;color:#FFC72C!important;font-weight:800;letter-spacing:2px;font-size:13px;margin-bottom:4px}
+.rows a.wt b{font-size:22px;line-height:1.2;text-shadow:0 2px 6px rgba(0,0,0,.35)}
+.rows a.wt i{position:absolute!important;right:22px;bottom:18px;font-style:normal;font-size:26px;color:#FFC72C!important}
+@media(max-width:900px){.rows a.wt{min-height:150px}.rows a.wt b{font-size:19px}}
+/* shorter Google reviews */
+.gcard p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
