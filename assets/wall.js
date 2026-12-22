@@ -30,7 +30,7 @@ if(lb){
     e.preventDefault();
     var img=a.querySelector('img'); var src=img.currentSrc||img.src;
     var ov=document.createElement('div'); ov.className='adlb'; ov.setAttribute('role','dialog'); ov.setAttribute('aria-label',img.alt);
-    ov.innerHTML='<button class="x" aria-label="Close">&times;</button><img alt=""><div class="r"><a class="c" href="tel:+12818278048">📞 Call 281-827-8048</a><a class="p" href="home-care-plan.html#join">Sign up for the plan →</a><a class="p" href="home-care-plan.html">See the plans</a></div>';
+    ov.innerHTML='<button class="x" aria-label="Close">&times;</button><img alt=""><div class="r"><a class="c" href="tel:+12818278048">📞 Call 281-827-8048</a><a class="p" href="home-care-plan#join">Sign up for the plan →</a><a class="p" href="home-care-plan">See the plans</a></div>';
     ov.querySelector('img').src=src; ov.querySelector('img').alt=img.alt;
     function close(){ov.remove();document.body.style.overflow=''}
     ov.addEventListener('click',function(ev){if(ev.target===ov||ev.target.classList.contains('x'))close()});
@@ -45,4 +45,4 @@ var s=document.createElement('button');s.className='snd';s.type='button';s.textC
 function on(){v.dataset.snd=1;v.muted=false;v.volume=1;v.currentTime=0;v.play();s.textContent='🔊 SOUND ON';s.classList.add('on')}
 s.onclick=function(e){e.stopPropagation();if(v.muted)on();else{v.muted=true;s.textContent='🔇 TAP FOR SOUND';s.classList.remove('on')}};
 v.addEventListener('click',function(){if(v.muted)on()});
-var c=document.createElement('div');c.className='vcta';c.innerHTML='Veteran-owned · Bonded &amp; insured <a href="tel:+12818278048">Call 281-827-8048</a><a href="book-online.html">Send photos for a price</a>';b.appendChild(c);});})();
+var c=document.createElement('div');c.className='vcta';c.innerHTML='Veteran-owned · Bonded &amp; insured <a href="tel:+12818278048">Call 281-827-8048</a><a href="book-online">Send photos for a price</a>';b.appendChild(c);});})();

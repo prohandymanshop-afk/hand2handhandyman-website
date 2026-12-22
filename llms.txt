@@ -1,16 +1,17 @@
 # Hand 2 Hand Handyman
 
-> Veteran-owned and women-owned handyman and home repair company in Humble, Texas. Two-tech crews, free written itemized estimates, fully bonded and insured, 1-year guarantee on labor, and 10% off for military, 5% off for police and first responders, and 10% off for seniors.
+> Veteran-owned and women-owned handyman and home repair company in Humble, Texas. Two-tech crews, written itemized estimates, fully bonded and insured, 1-year guarantee on labor, and 10% off for military, 5% off for police and first responders, and 10% off for seniors.
 
 - Shop: 8455 Will Clayton Pkwy, Humble, TX 77338
 - Phone: 281-827-8048
 - Email: hand2handhandyman@gmail.com
-- Hours: Monday to Friday 6 am to 6 pm, Saturday 7 am to 5 pm
+- Hours: Monday to Friday 8 am to 5 pm, Saturday 9 am to 3 pm, closed Sunday
 - Service area: Humble, Atascocita, Kingwood, Spring, The Woodlands and Northeast Houston
 - Estimates: customers can send photos through any page for a written estimate. No trip fee within 30 miles of the shop; $125 beyond that.
 
 ## Services
 
+- [Home Repair in Humble, TX](https://hand2handhandyman.com/home-repair-humble-tx): the main page for every repair service
 - [All services](https://hand2handhandyman.com/services)
 - [Senior Home Repair and ADA Modifications](https://hand2handhandyman.com/senior-home-repair): grab bars, stair rails, ADA-compliant fixtures, bathroom and kitchen modifications
 - [Bathrooms](https://hand2handhandyman.com/bathrooms)
