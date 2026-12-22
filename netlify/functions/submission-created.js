@@ -57,7 +57,7 @@ Thanks for reaching out to Hand 2 Hand Handyman. We got your request and someone
 If you have more photos to send, just reply to this email with them attached.
 
 Need us sooner? Call the shop at 281-827-8048.
-Monday to Friday 6 AM to 6 PM, Saturday 7 AM to 5 PM.
+Monday to Friday 8 AM to 5 PM, Saturday 9 AM to 3 PM.
 
 Hand 2 Hand Handyman
 8455 Will Clayton Pkwy, Humble, TX 77338
