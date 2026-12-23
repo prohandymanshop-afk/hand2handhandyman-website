@@ -61,8 +61,7 @@ Monday to Friday 8 AM to 5 PM, Saturday 9 AM to 3 PM.
 
 Hand 2 Hand Handyman
 8455 Will Clayton Pkwy, Humble, TX 77338
-hand2handhandyman.com
-Fully bonded and insured`,
+hand2handhandyman.com`,
       });
       console.log("Customer reply sent");
     }

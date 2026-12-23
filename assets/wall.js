@@ -45,4 +45,4 @@ var s=document.createElement('button');s.className='snd';s.type='button';s.textC
 function on(){v.dataset.snd=1;v.muted=false;v.volume=1;v.currentTime=0;v.play();s.textContent='🔊 SOUND ON';s.classList.add('on')}
 s.onclick=function(e){e.stopPropagation();if(v.muted)on();else{v.muted=true;s.textContent='🔇 TAP FOR SOUND';s.classList.remove('on')}};
 v.addEventListener('click',function(){if(v.muted)on()});
-var c=document.createElement('div');c.className='vcta';c.innerHTML='Veteran-owned · Bonded &amp; insured <a href="tel:+12818278048">Call 281-827-8048</a><a href="book-online">Send photos for a price</a>';b.appendChild(c);});})();
+var c=document.createElement('div');c.className='vcta';c.innerHTML='Veteran-owned <a href="tel:+12818278048">Call 281-827-8048</a><a href="book-online">Send photos for a price</a>';b.appendChild(c);});})();
