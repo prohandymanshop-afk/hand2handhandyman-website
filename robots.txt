@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /thanks
-Disallow: /hiring-thanks
+Disallow: /join-the-crew-thanks
 Disallow: /lp-estimate
 
 Sitemap: https://hand2handhandyman.com/sitemap.xml
