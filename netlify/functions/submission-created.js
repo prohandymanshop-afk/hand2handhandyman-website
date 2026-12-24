@@ -19,10 +19,16 @@ function fileUrl(v) {
 }
 
 exports.handler = async (event) => {
-  let data = {};
-  try { data = (JSON.parse(event.body || "{}").payload || {}).data || {}; } catch (e) {}
+  let data = {}, formName = "";
+  try {
+    const p = JSON.parse(event.body || "{}").payload || {};
+    data = p.data || {};
+    formName = p.form_name || data["form-name"] || "";
+  } catch (e) {}
   if (!GPASS) { console.log("Emails skipped: Gmail app password not set"); return { statusCode: 200, body: "not configured" }; }
   const t = nodemailer.createTransport({ service: "gmail", auth: { user: GUSER, pass: GPASS } });
+
+  if (formName === "job-application") return jobApplication(t, data);
 
   // 1) Copy to owner
   try {
@@ -70,3 +76,58 @@ Fully bonded and insured`,
 
   return { statusCode: 200, body: "done" };
 };
+
+
+// Job applications from the hiring page get their own emails.
+const JOB_LABELS = {
+  name: "Name", phone: "Phone", email: "Email", city: "Lives in", trade: "Job wanted", experience: "Years of experience",
+  truck: "Own truck", tools: "Own tools", license: "Trade license", drivers_license: "Driver's license",
+  start_date: "Can start", hours_wanted: "Hours wanted", pay_wanted: "Pay wanted",
+  job1_company: "Last job: company", job1_title: "Last job: position", job1_dates: "Last job: dates", job1_reason: "Last job: why they left",
+  job2_company: "Job before: company", job2_title: "Job before: position", job2_dates: "Job before: dates", job2_reason: "Job before: why they left",
+  ref1_name: "Reference 1", ref1_phone: "Reference 1 phone", ref2_name: "Reference 2", ref2_phone: "Reference 2 phone",
+  message: "About their work", can_work: "18 or older and allowed to work in the U.S.", true_answers: "Says answers are true",
+};
+async function jobApplication(t, data) {
+  const to = String(data.email || "").trim();
+  const good = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to);
+  try {
+    const lines = Object.keys(JOB_LABELS).filter((k) => data[k]).map((k) => `${JOB_LABELS[k]}: ${data[k]}`);
+    const file = fileUrl(data.resume);
+    if (file) lines.push("", "Resume or photo:", file);
+    await t.sendMail({
+      from: `"Hand 2 Hand Handyman Website" <${GUSER}>`,
+      to: [GUSER, OWNER_COPY],
+      replyTo: good ? to : GUSER,
+      subject: `Job application: ${data.trade || "crew"} - ${data.name || "website form"}${data.phone ? " - " + data.phone : ""}`,
+      text: `Someone applied for a job on hand2handhandyman.com.\n\n${lines.join("\n")}`,
+    });
+    console.log("Application copy sent");
+  } catch (e) { console.log("Application copy failed:", e.message); }
+  try {
+    if (good) {
+      const first = String(data.name || "").trim().split(/\s+/)[0] || "there";
+      await t.sendMail({
+        from: `"Hand 2 Hand Handyman" <${GUSER}>`,
+        to,
+        replyTo: GUSER,
+        subject: "We got your application - Hand 2 Hand Handyman",
+        text:
+`Hi ${first},
+
+Thank you for applying to work with Hand 2 Hand Handyman. We got your application and we'll read it at the office. If it looks like a fit, we'll call you to talk about the job, the pay and the hours.
+
+If you have a resume or photos of your work to send, just reply to this email with them attached.
+
+Questions? Call 281-827-8048.
+Monday to Friday 8 AM to 5 PM, Saturday 9 AM to 3 PM.
+
+Hand 2 Hand Handyman
+8455 Will Clayton Pkwy, Humble, TX 77338
+hand2handhandyman.com`,
+      });
+      console.log("Applicant reply sent");
+    }
+  } catch (e) { console.log("Applicant reply failed:", e.message); }
+  return { statusCode: 200, body: "done" };
+}
