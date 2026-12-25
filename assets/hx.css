@@ -33,3 +33,12 @@
 .tiers{grid-template-columns:repeat(3,minmax(0,1fr))}.tiers>*{min-width:0}@media(max-width:1500px){.tiers{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}}html{overflow-x:clip}
 .media .ms img[src*="makeover"]{object-position:18% 12%}
 @media(max-width:900px){.media .ms img[src*="paint-can"]{object-position:50% 27%}.media .ms img[src*="column-repair"]{object-position:50% 34%}.media .ms img[src*="mold"]{object-position:50% 45%}.media .ms img[src*="floor-finished"]{object-position:50% 78%}.media .ms img[src*="painting-living"]{object-position:50% 24%}}
+/* the service list, with pictures */
+.guide .gc a[href]{position:relative;overflow:hidden;display:flex!important;flex-direction:column;height:auto!important;max-height:none!important;padding:0!important;background:#062A66!important;border:0!important;color:#fff!important;clip-path:polygon(0 0,100% 0,100% calc(100% - 20px),calc(100% - 20px) 100%,0 100%)!important}
+.guide .gc a[href]:after,.guide .gc a[href]:before{display:none!important}
+.gc a .gcp{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
+.gct{display:block;flex:1;padding:10px 18px 24px;font:800 27px/1.02 'Barlow Condensed',sans-serif;text-transform:uppercase}
+.guide .gc a .gct small{display:block!important;margin-top:7px;color:#E6ECF7!important;font:500 15.5px/1.4 Barlow,sans-serif!important;text-transform:none!important;letter-spacing:0;overflow:visible!important;max-height:none!important;-webkit-line-clamp:unset!important}
+.guide .gc a[href]:nth-child(even){background:#FFC72C!important;color:#062A66!important}.guide .gc a[href]:nth-child(even) small{color:#14233f!important}
+.guide .gc a[href]:last-child:nth-child(odd){grid-column:1/-1}.guide .gc a[href]:last-child:nth-child(odd) .gcp{aspect-ratio:21/8}
+@media(max-width:900px){.gct{font-size:21px;padding:8px 12px 20px}.guide .gc a .gct small{font-size:14px!important}}
