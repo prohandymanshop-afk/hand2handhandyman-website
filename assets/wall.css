@@ -680,3 +680,6 @@ p{margin:0 0 14px}
 @keyframes msfade3{0%{opacity:0}8%{opacity:1}33.3%{opacity:1}41.3%{opacity:0}100%{opacity:0}}
 @keyframes msfade2{0%{opacity:0}12%{opacity:1}50%{opacity:1}62%{opacity:0}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.media .ms img:first-child,.media .ms img:first-child~img{animation:none}}
+/* nine menu items: keep the call button on screen on shorter windows */
+@media (min-width:901px) and (max-height:900px){.rail .lg{padding:10px 12px 4px}.rail .lg img{width:68px}.rail nav a,.rail nav button{padding:7px 4px;gap:2px;font-size:13px}.rail svg{width:23px;height:23px}.rail .call{margin:4px 10px 10px;padding:7px 4px}}
+@media (max-width:900px){.rail nav a[data-hm]{display:flex}.rail nav a,.rail nav button{font-size:11px;letter-spacing:.3px;padding:9px 0;min-width:0}.rail .call{padding:4px 7px}.rail .call b{font-size:13px}}
