@@ -1,0 +1,35 @@
+/* what we handle: picture cards */
+.hx-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.hx{position:relative;overflow:hidden;background:#0A3D91;aspect-ratio:4/3;clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%)}
+.hx img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.hx:hover img{transform:scale(1.05)}
+.hx>b{position:absolute;left:0;bottom:0;max-width:88%;padding:9px 30px 9px 14px;background:#FFC72C;color:#062A66;font:800 21px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 100%,0 100%)}
+.hx:nth-child(even)>b{background:#0A3D91;color:#fff}
+.hx:focus-visible{outline:4px solid #FFC72C;outline-offset:-4px}
+/* how a job goes */
+.flow.hx-f>div{padding:0;display:flex;flex-direction:column}
+.flow.hx-f img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.flow.hx-f span{display:block;padding:14px 16px 16px}
+/* estimate from your phone */
+.hx-ph{position:relative;overflow:hidden;min-height:320px;display:flex;align-items:flex-end;margin:0 0 46px;background:#0A3D91 url(../images/hx/phone.jpg) 50% 42%/cover}
+.hx-ph div{background:#062A66;color:#fff;padding:18px 60px 18px 22px;max-width:78%;clip-path:polygon(0 0,calc(100% - 46px) 0,100% 100%,0 100%)}
+.hx-ph b{display:block;font:800 31px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:#FFC72C}
+.hx-ph p{margin:6px 0 12px;font-size:16px;color:#fff}
+.hx-ph a{display:inline-block;background:#FFC72C;color:#062A66;font:800 20px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;padding:13px 18px;text-decoration:none}
+/* back and forward */
+.hx-n{position:absolute;z-index:6;top:50%;width:48px;height:48px;margin-top:-24px;border:0;padding:0;background:none;cursor:pointer;color:#fff;filter:drop-shadow(0 1px 4px rgba(0,0,0,.75))}
+.hx-n svg{width:34px;height:34px;display:block;margin:auto;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hx-n.p{left:4px}.hx-n.f{right:4px}
+@media(max-width:1200px){.hx-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.split .media{height:270px}.hx-g{gap:9px}.hx>b{font-size:17px;padding:7px 22px 7px 10px;max-width:94%}.flow.hx-f span{padding:11px 12px 14px}.hx-ph{min-height:290px}.hx-ph div{max-width:90%}.hx-ph b{font-size:26px}}
+/* opening pictures: one at a time, never on top of each other */
+.media .ms img{animation:none!important;opacity:0!important;transition:opacity .6s}
+.media .ms img:first-child{opacity:1!important}
+.media .ms.on img{opacity:0!important}.media .ms.on img.now{opacity:1!important}
+@media(min-width:901px){.split .media{height:calc(100vh - 46px)}}
+.media .ms img[src*="crew"],.media .ms img[src*="framing"],.media .ms img[src*="makeover"]{object-position:50% 12%}
+.hx-ph{background-position:50% 50%;min-height:400px}.hx-ph div{max-width:62%}
+@media(max-width:900px){.hx-ph{min-height:0;display:block;background:#062A66}.hx-ph:before{content:"";display:block;height:230px;background:url(../images/hx/phone.jpg) 50% 50%/cover}.hx-ph div{max-width:none;clip-path:none}}
+.tiers{grid-template-columns:repeat(3,minmax(0,1fr))}.tiers>*{min-width:0}@media(max-width:1500px){.tiers{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}}html{overflow-x:clip}
+.media .ms img[src*="makeover"]{object-position:18% 12%}
+@media(max-width:900px){.media .ms img[src*="paint-can"]{object-position:50% 27%}.media .ms img[src*="column-repair"]{object-position:50% 34%}.media .ms img[src*="mold"]{object-position:50% 45%}.media .ms img[src*="floor-finished"]{object-position:50% 78%}.media .ms img[src*="painting-living"]{object-position:50% 24%}}
