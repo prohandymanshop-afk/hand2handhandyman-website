@@ -29,3 +29,10 @@ document.querySelectorAll(".hx-f>div").forEach(function(d,i){link(d,["book-onlin
 document.querySelectorAll(".hx-ph").forEach(function(d){link(d,"book-online")});document.querySelectorAll(".hp").forEach(function(d){link(d,"book-online")});
 document.querySelectorAll("main img,.good,.bad,.fad img").forEach(function(e){if(e.offsetWidth>70&&!/svg|badge|flag/.test(e.getAttribute("src")||""))link(e,"book-online")})}
 document.readyState=="loading"?document.addEventListener("DOMContentLoaded",go):go()}();
+
+/* keep people from saving the pictures: no right-click, long-press or drag on photos and videos */
+!function(){var s=document.createElement("style");s.textContent="img,video,picture{-webkit-touch-callout:none;-webkit-user-drag:none;-webkit-user-select:none;user-select:none}a:has(img){-webkit-touch-callout:none}";document.head.appendChild(s);
+function pic(e){if(e.target.closest&&e.target.closest("a[download],input,textarea"))return false;var t=e.target;if(/^(IMG|VIDEO|PICTURE)$/.test(t.tagName))return true;var x=e.clientX,y=e.clientY,L=document.elementsFromPoint?document.elementsFromPoint(x,y):[t];for(var i=0;i<L.length;i++){if(L[i]===document.body)break;if(/^(IMG|VIDEO)$/.test(L[i].tagName)||/url\(/.test(getComputedStyle(L[i]).backgroundImage))return true}return !!(t.closest&&t.closest("a")&&t.closest("a").querySelector("img"))}
+document.addEventListener("contextmenu",function(e){if(pic(e))e.preventDefault()},true);
+document.addEventListener("dragstart",function(e){var t=e.target;if(t.tagName=="IMG"||t.querySelector&&t.querySelector("img"))e.preventDefault()},true);
+function v(){document.querySelectorAll("video").forEach(function(e){e.setAttribute("controlslist","nodownload noremoteplayback");e.disablePictureInPicture=true})}v();document.addEventListener("DOMContentLoaded",v);document.addEventListener("play",v,true)}();
