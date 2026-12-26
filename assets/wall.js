@@ -31,7 +31,7 @@ if(lb){
     var img=a.querySelector('img'); var src=img.currentSrc||img.src;
     var ov=document.createElement('div'); ov.className='adlb'; ov.setAttribute('role','dialog'); ov.setAttribute('aria-label',img.alt);
     ov.innerHTML='<button class="x" aria-label="Close">&times;</button><img alt=""><div class="r"><a class="c" href="tel:+12818278048">📞 Call 281-827-8048</a><a class="p" href="home-care-plan#join">Sign up for the plan →</a><a class="p" href="home-care-plan">See the plans</a></div>';
-    ov.querySelector('img').src=src; ov.querySelector('img').alt=img.alt;
+    ov.querySelector('img').src=src.replace("images/c/","images/"); ov.querySelector('img').alt=img.alt;
     function close(){ov.remove();document.body.style.overflow=''}
     ov.addEventListener('click',function(ev){if(ev.target===ov||ev.target.classList.contains('x'))close()});
     document.addEventListener('keydown',function k(ev){if(ev.key==='Escape'){close();document.removeEventListener('keydown',k)}});
