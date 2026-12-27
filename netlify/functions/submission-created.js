@@ -8,6 +8,7 @@ const OWNER_COPY = "ministerreric@gmail.com";
 const GPASS = (process.env.GMAIL_APP_PASSWORD || process.env.gmail_app_password || "").replace(/\s+/g, "");
 
 const LABELS = {
+  receipt_no: "Receipt number",
   name: "Name", phone: "Phone", email: "Email", address: "Job address", message: "What needs fixing",
   timeline: "When", preferred_date: "Preferred day", preferred_time: "Preferred time", heard_about: "How they heard about us",
 };
@@ -50,15 +51,25 @@ exports.handler = async (event) => {
     const to = String(data.email || "").trim();
     if (to && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to)) {
       const first = String(data.name || "").trim().split(/\s+/)[0] || "there";
+      const sent = Object.keys(LABELS).filter((k) => data[k] && k !== "heard_about").map((k) => `${LABELS[k]}: ${data[k]}`);
+      const pics = [1, 2, 3, 4, 5].filter((n) => fileUrl(data["photo" + n])).length;
+      if (pics) sent.push(`Photos or video sent: ${pics}`);
+      const when = new Date().toLocaleString("en-US", { timeZone: "America/Chicago", dateStyle: "long", timeStyle: "short" });
       await t.sendMail({
         from: `"Hand 2 Hand Handyman" <${GUSER}>`,
         to,
         replyTo: GUSER,
-        subject: "We got your request - Hand 2 Hand Handyman",
+        subject: `Your receipt${data.receipt_no ? " " + data.receipt_no : ""}: we got your request - Hand 2 Hand Handyman`,
         text:
 `Hi ${first},
 
 Thanks for reaching out to Hand 2 Hand Handyman. We got your request and someone from our shop will call you back soon to talk about your estimate.
+
+YOUR RECEIPT
+Received: ${when}
+${sent.join("\n")}
+
+This shows we got your request. It is not a bill, and nothing has been charged.
 
 If you have more photos to send, just reply to this email with them attached.
 
