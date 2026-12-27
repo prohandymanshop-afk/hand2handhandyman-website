@@ -20,7 +20,7 @@ LATEST_ONLY = {'thanks', 'join-the-crew-thanks', 'privacy', 'blog', 'home-care-b
 SIGNOFF = re.compile(r'^(Want us to take a look|Follow the directions that came with|Would you rather hand it off|How to$)|8455 Will Clayton', re.I)
 OWN = {
  'index': ['blog-do-it-right-the-first-time'], 'about': ['blog-veteran-owned-handyman-humble'], 'handyman': ['blog-what-fits-in-a-half-day-handyman-visit'],
- 'services': ['blog-how-to-write-a-honey-do-list'], 'book-online': ['blog-photos-for-a-faster-estimate'], 'contact': ['blog-photos-for-a-faster-estimate'],
+ 'home-flippers': ['blog-getting-a-home-ready-to-sell'], 'services': ['blog-how-to-write-a-honey-do-list'], 'book-online': ['blog-photos-for-a-faster-estimate'], 'contact': ['blog-photos-for-a-faster-estimate'],
  'faq': ['blog-is-a-home-care-plan-worth-it'], 'home-care-plan': ['blog-what-happens-on-a-home-care-plan-visit'],
  'home-repair-humble-tx': ['blog-getting-a-home-ready-to-sell'], 'how-to': ['how-to-caulk-a-bathtub'], 'jobs': ['blog-garage-into-usable-space'],
  'crew': ['how-to-frame-a-wall'], 'join-the-crew': ['how-to-replace-an-interior-door'], 'flyer': ['blog-spring-home-checklist-humble-tx'], 'lp-estimate': ['blog-how-to-write-a-honey-do-list'],
