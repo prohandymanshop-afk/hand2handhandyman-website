@@ -263,3 +263,5 @@ html body .hx-ph p{padding-top:12px!important;position:relative;z-index:2}
 .mason{columns:3 100px!important}
 .hx-wn{height:200px}
 }
+.hx-home{max-width:1100px;margin:0 auto;padding:22px 18px 8px!important}
+@media(max-width:900px){.hx-st .hx-ad,.hx-sg .hx-ad{max-width:300px!important;margin:0 auto!important}}
