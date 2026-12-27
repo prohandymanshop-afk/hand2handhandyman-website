@@ -1,0 +1,672 @@
+{
+ "about": {
+  "from": 0,
+  "post": "blog-veteran-owned-handyman-humble",
+  "to": 5
+ },
+ "area-aldine": {
+  "from": 0,
+  "post": "blog-houston-humidity-home-checklist",
+  "to": 6
+ },
+ "area-atascocita": {
+  "from": 0,
+  "post": "blog-after-the-storm-walk-around",
+  "to": 5
+ },
+ "area-balmoral": {
+  "from": 0,
+  "post": "blog-why-your-door-sticks-in-summer",
+  "to": 6
+ },
+ "area-crosby": {
+  "from": 0,
+  "post": "blog-nail-pops-and-hairline-cracks",
+  "to": 6
+ },
+ "area-fall-creek": {
+  "from": 0,
+  "post": "blog-slow-leak-under-the-sink",
+  "to": 5
+ },
+ "area-huffman": {
+  "from": 0,
+  "post": "blog-soft-wood-around-door-frame",
+  "to": 6
+ },
+ "area-humble": {
+  "from": 0,
+  "post": "blog-water-and-storm-damage-restoration",
+  "to": 8
+ },
+ "area-kingwood": {
+  "from": 0,
+  "post": "blog-bathroom-update-without-full-remodel",
+  "to": 6
+ },
+ "area-lake-houston": {
+  "from": 0,
+  "post": "blog-safer-home-for-aging-parents",
+  "to": 6
+ },
+ "area-lakeshore": {
+  "from": 0,
+  "post": "how-to-replace-a-faucet",
+  "to": 5
+ },
+ "area-northeast-houston": {
+  "from": 1,
+  "post": "blog-is-a-home-care-plan-worth-it",
+  "to": 6
+ },
+ "area-sheldon": {
+  "from": 0,
+  "post": "how-to-fix-a-running-toilet",
+  "to": 5
+ },
+ "area-spring": {
+  "from": 0,
+  "post": "how-to-replace-a-garbage-disposal",
+  "to": 5
+ },
+ "area-summerwood": {
+  "from": 0,
+  "post": "how-to-patch-a-hole-in-drywall",
+  "to": 5
+ },
+ "area-the-woodlands": {
+  "from": 0,
+  "post": "how-to-fix-a-sagging-gate",
+  "to": 5
+ },
+ "area-waters-edge": {
+  "from": 0,
+  "post": "blog-what-fits-in-a-half-day-handyman-visit",
+  "to": 5
+ },
+ "bathrooms": {
+  "from": 0,
+  "post": "blog-bathroom-update-without-full-remodel",
+  "to": 6
+ },
+ "bathrooms-atascocita-tx": {
+  "from": 0,
+  "post": "how-to-caulk-a-bathtub",
+  "to": 3
+ },
+ "bathrooms-humble-tx": {
+  "from": 0,
+  "post": "how-to-fix-a-running-toilet",
+  "to": 3
+ },
+ "bathrooms-kingwood-tx": {
+  "from": 0,
+  "post": "how-to-replace-a-faucet",
+  "to": 3
+ },
+ "bathrooms-northeast-houston": {
+  "from": 0,
+  "post": "blog-bathroom-update-without-full-remodel",
+  "to": 3
+ },
+ "bathrooms-spring-tx": {
+  "from": 3,
+  "post": "blog-bathroom-update-without-full-remodel",
+  "to": 6
+ },
+ "book-online": {
+  "from": 0,
+  "post": "blog-photos-for-a-faster-estimate",
+  "to": 6
+ },
+ "building-maintenance": {
+  "from": 0,
+  "post": "blog-apartment-make-ready-checklist",
+  "to": 6
+ },
+ "building-maintenance-atascocita-tx": {
+  "from": 0,
+  "post": "blog-apartment-make-ready-checklist",
+  "to": 3
+ },
+ "building-maintenance-humble-tx": {
+  "from": 3,
+  "post": "blog-apartment-make-ready-checklist",
+  "to": 6
+ },
+ "building-maintenance-kingwood-tx": {
+  "from": 1,
+  "post": "blog-apartment-make-ready-checklist",
+  "to": 4
+ },
+ "building-maintenance-northeast-houston": {
+  "from": 2,
+  "post": "blog-apartment-make-ready-checklist",
+  "to": 5
+ },
+ "building-maintenance-spring-tx": {
+  "from": 3,
+  "post": "blog-apartment-make-ready-checklist",
+  "to": 6
+ },
+ "cabinets": {
+  "from": 0,
+  "post": "how-to-paint-kitchen-cabinets",
+  "to": 5
+ },
+ "cabinets-atascocita-tx": {
+  "from": 0,
+  "post": "how-to-paint-kitchen-cabinets",
+  "to": 3
+ },
+ "cabinets-humble-tx": {
+  "from": 1,
+  "post": "how-to-paint-kitchen-cabinets",
+  "to": 3
+ },
+ "cabinets-kingwood-tx": {
+  "from": 2,
+  "post": "blog-slow-leak-under-the-sink",
+  "to": 5
+ },
+ "cabinets-northeast-houston": {
+  "from": 2,
+  "post": "how-to-paint-kitchen-cabinets",
+  "to": 3
+ },
+ "cabinets-spring-tx": {
+  "from": 0,
+  "post": "blog-slow-leak-under-the-sink",
+  "to": 5
+ },
+ "concrete": {
+  "from": 0,
+  "post": "blog-why-concrete-cracks",
+  "to": 5
+ },
+ "contact": {
+  "from": 0,
+  "post": "blog-photos-for-a-faster-estimate",
+  "to": 6
+ },
+ "countertops": {
+  "from": 0,
+  "post": "blog-how-to-choose-a-countertop",
+  "to": 6
+ },
+ "crew": {
+  "from": 0,
+  "post": "how-to-frame-a-wall",
+  "to": 5
+ },
+ "decks": {
+  "from": 0,
+  "post": "blog-is-your-deck-safe",
+  "to": 7
+ },
+ "decks-atascocita-tx": {
+  "from": 0,
+  "post": "blog-deck-stain-or-paint",
+  "to": 7
+ },
+ "decks-humble-tx": {
+  "from": 0,
+  "post": "blog-is-your-deck-safe",
+  "to": 5
+ },
+ "decks-kingwood-tx": {
+  "from": 0,
+  "post": "blog-deck-stain-or-paint",
+  "to": 5
+ },
+ "decks-northeast-houston": {
+  "from": 4,
+  "post": "blog-is-your-deck-safe",
+  "to": 7
+ },
+ "decks-spring-tx": {
+  "from": 4,
+  "post": "blog-deck-stain-or-paint",
+  "to": 7
+ },
+ "doors": {
+  "from": 0,
+  "post": "blog-why-your-door-sticks-in-summer",
+  "to": 6
+ },
+ "drywall": {
+  "from": 0,
+  "post": "blog-nail-pops-and-hairline-cracks",
+  "to": 6
+ },
+ "drywall-atascocita-tx": {
+  "from": 0,
+  "post": "how-to-patch-a-hole-in-drywall",
+  "to": 3
+ },
+ "drywall-humble-tx": {
+  "from": 0,
+  "post": "blog-nail-pops-and-hairline-cracks",
+  "to": 4
+ },
+ "drywall-kingwood-tx": {
+  "from": 1,
+  "post": "how-to-patch-a-hole-in-drywall",
+  "to": 3
+ },
+ "drywall-northeast-houston": {
+  "from": 3,
+  "post": "blog-nail-pops-and-hairline-cracks",
+  "to": 6
+ },
+ "drywall-spring-tx": {
+  "from": 2,
+  "post": "how-to-patch-a-hole-in-drywall",
+  "to": 3
+ },
+ "epoxy-floors": {
+  "from": 0,
+  "post": "blog-epoxy-garage-floor-prep",
+  "to": 6
+ },
+ "epoxy-tables": {
+  "from": 0,
+  "post": "blog-how-an-epoxy-river-table-is-made",
+  "to": 7
+ },
+ "faq": {
+  "from": 0,
+  "post": "blog-is-a-home-care-plan-worth-it",
+  "to": 6
+ },
+ "fences": {
+  "from": 0,
+  "post": "how-to-fix-a-sagging-gate",
+  "to": 5
+ },
+ "flooring": {
+  "from": 0,
+  "post": "how-to-install-vinyl-plank-flooring",
+  "to": 5
+ },
+ "flooring-atascocita-tx": {
+  "from": 0,
+  "post": "how-to-install-vinyl-plank-flooring",
+  "to": 3
+ },
+ "flooring-humble-tx": {
+  "from": 1,
+  "post": "how-to-install-vinyl-plank-flooring",
+  "to": 3
+ },
+ "flooring-kingwood-tx": {
+  "from": 2,
+  "post": "how-to-install-vinyl-plank-flooring",
+  "to": 3
+ },
+ "flooring-northeast-houston": {
+  "from": 0,
+  "post": "how-to-install-vinyl-plank-flooring",
+  "to": 5
+ },
+ "flooring-spring-tx": {
+  "from": 0,
+  "post": "how-to-install-vinyl-plank-flooring",
+  "to": 3
+ },
+ "flyer": {
+  "from": 0,
+  "post": "blog-spring-home-checklist-humble-tx",
+  "to": 5
+ },
+ "handyman": {
+  "from": 0,
+  "post": "blog-what-fits-in-a-half-day-handyman-visit",
+  "to": 6
+ },
+ "handyman-aldine": {
+  "from": 1,
+  "post": "blog-spring-home-checklist-humble-tx",
+  "to": 5
+ },
+ "handyman-atascocita-tx": {
+  "from": 1,
+  "post": "blog-veteran-owned-handyman-humble",
+  "to": 5
+ },
+ "handyman-balmoral": {
+  "from": 0,
+  "post": "blog-houston-humidity-home-checklist",
+  "to": 4
+ },
+ "handyman-crosby-tx": {
+  "from": 0,
+  "post": "blog-after-the-storm-walk-around",
+  "to": 2
+ },
+ "handyman-fall-creek": {
+  "from": 2,
+  "post": "blog-after-the-storm-walk-around",
+  "to": 5
+ },
+ "handyman-huffman-tx": {
+  "from": 0,
+  "post": "blog-getting-a-home-ready-to-sell",
+  "to": 5
+ },
+ "handyman-kingwood-tx": {
+  "from": 0,
+  "post": "blog-do-it-right-the-first-time",
+  "to": 4
+ },
+ "handyman-lake-houston": {
+  "from": 0,
+  "post": "blog-garage-into-usable-space",
+  "to": 4
+ },
+ "handyman-lakeshore": {
+  "from": 1,
+  "post": "blog-slow-leak-under-the-sink",
+  "to": 5
+ },
+ "handyman-northeast-houston": {
+  "from": 0,
+  "post": "how-to-replace-a-garbage-disposal",
+  "to": 3
+ },
+ "handyman-sheldon": {
+  "from": 0,
+  "post": "blog-soft-wood-around-door-frame",
+  "to": 4
+ },
+ "handyman-spring-tx": {
+  "from": 0,
+  "post": "how-to-frame-a-wall",
+  "to": 3
+ },
+ "handyman-summerwood": {
+  "from": 0,
+  "post": "blog-water-and-storm-damage-restoration",
+  "to": 5
+ },
+ "handyman-the-woodlands-tx": {
+  "from": 2,
+  "post": "blog-garage-into-usable-space",
+  "to": 6
+ },
+ "handyman-waters-edge": {
+  "from": 0,
+  "post": "blog-safer-home-for-aging-parents",
+  "to": 5
+ },
+ "home-care-plan": {
+  "from": 0,
+  "post": "blog-what-happens-on-a-home-care-plan-visit",
+  "to": 6
+ },
+ "home-repair-humble-tx": {
+  "from": 0,
+  "post": "blog-getting-a-home-ready-to-sell",
+  "to": 6
+ },
+ "how-to": {
+  "from": 0,
+  "post": "how-to-caulk-a-bathtub",
+  "to": 5
+ },
+ "index": {
+  "from": 0,
+  "post": "blog-do-it-right-the-first-time",
+  "to": 6
+ },
+ "jobs": {
+  "from": 0,
+  "post": "blog-garage-into-usable-space",
+  "to": 6
+ },
+ "join-the-crew": {
+  "from": 0,
+  "post": "how-to-replace-an-interior-door",
+  "to": 5
+ },
+ "kitchens": {
+  "from": 0,
+  "post": "blog-kitchen-remodel-what-order",
+  "to": 6
+ },
+ "kitchens-atascocita-tx": {
+  "from": 0,
+  "post": "blog-kitchen-remodel-what-order",
+  "to": 3
+ },
+ "kitchens-humble-tx": {
+  "from": 3,
+  "post": "blog-kitchen-remodel-what-order",
+  "to": 6
+ },
+ "kitchens-kingwood-tx": {
+  "from": 1,
+  "post": "blog-kitchen-remodel-what-order",
+  "to": 4
+ },
+ "kitchens-northeast-houston": {
+  "from": 1,
+  "post": "how-to-replace-a-faucet",
+  "to": 3
+ },
+ "kitchens-spring-tx": {
+  "from": 1,
+  "post": "how-to-replace-a-garbage-disposal",
+  "to": 3
+ },
+ "lp-estimate": {
+  "from": 0,
+  "post": "blog-how-to-write-a-honey-do-list",
+  "to": 7
+ },
+ "painting": {
+  "from": 0,
+  "post": "how-to-paint-a-room",
+  "to": 5
+ },
+ "painting-atascocita-tx": {
+  "from": 0,
+  "post": "how-to-paint-a-room",
+  "to": 3
+ },
+ "painting-humble-tx": {
+  "from": 1,
+  "post": "how-to-paint-a-room",
+  "to": 3
+ },
+ "painting-kingwood-tx": {
+  "from": 2,
+  "post": "how-to-paint-a-room",
+  "to": 3
+ },
+ "painting-northeast-houston": {
+  "from": 0,
+  "post": "how-to-paint-a-room",
+  "to": 5
+ },
+ "painting-spring-tx": {
+  "from": 0,
+  "post": "how-to-paint-kitchen-cabinets",
+  "to": 5
+ },
+ "pool-chemical-service": {
+  "from": 0,
+  "post": "blog-how-to-balance-pool-chemicals-humble",
+  "to": 5
+ },
+ "restoration": {
+  "from": 0,
+  "post": "blog-water-and-storm-damage-restoration",
+  "to": 8
+ },
+ "rot-repair": {
+  "from": 0,
+  "post": "blog-soft-wood-around-door-frame",
+  "to": 6
+ },
+ "rot-repair-atascocita-tx": {
+  "from": 3,
+  "post": "blog-houston-humidity-home-checklist",
+  "to": 6
+ },
+ "rot-repair-humble-tx": {
+  "from": 3,
+  "post": "blog-soft-wood-around-door-frame",
+  "to": 6
+ },
+ "rot-repair-kingwood-tx": {
+  "from": 1,
+  "post": "blog-houston-humidity-home-checklist",
+  "to": 5
+ },
+ "rot-repair-northeast-houston": {
+  "from": 2,
+  "post": "blog-soft-wood-around-door-frame",
+  "to": 6
+ },
+ "rot-repair-spring-tx": {
+  "from": 2,
+  "post": "blog-houston-humidity-home-checklist",
+  "to": 6
+ },
+ "senior-home-repair": {
+  "from": 0,
+  "post": "blog-safer-home-for-aging-parents",
+  "to": 6
+ },
+ "senior-home-repair-atascocita-tx": {
+  "from": 0,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 4
+ },
+ "senior-home-repair-humble-tx": {
+  "from": 3,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 6
+ },
+ "senior-home-repair-kingwood-tx": {
+  "from": 1,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 5
+ },
+ "senior-home-repair-northeast-houston": {
+  "from": 2,
+  "post": "blog-safer-home-for-aging-parents",
+  "to": 6
+ },
+ "senior-home-repair-spring-tx": {
+  "from": 2,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 6
+ },
+ "senior-home-repair-the-woodlands-tx": {
+  "from": 1,
+  "post": "blog-safer-home-for-aging-parents",
+  "to": 6
+ },
+ "services": {
+  "from": 0,
+  "post": "blog-how-to-write-a-honey-do-list",
+  "to": 7
+ },
+ "soffits-fascia": {
+  "from": 0,
+  "post": "blog-houston-humidity-home-checklist",
+  "to": 6
+ },
+ "soffits-fascia-atascocita-tx": {
+  "from": 1,
+  "post": "blog-after-the-storm-walk-around",
+  "to": 3
+ },
+ "soffits-fascia-humble-tx": {
+  "from": 2,
+  "post": "blog-after-the-storm-walk-around",
+  "to": 5
+ },
+ "soffits-fascia-kingwood-tx": {
+  "from": 0,
+  "post": "blog-after-the-storm-walk-around",
+  "to": 2
+ },
+ "soffits-fascia-northeast-houston": {
+  "from": 0,
+  "post": "blog-after-the-storm-walk-around",
+  "to": 5
+ },
+ "soffits-fascia-spring-tx": {
+  "from": 0,
+  "post": "blog-houston-humidity-home-checklist",
+  "to": 4
+ },
+ "stairwells": {
+  "from": 0,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 6
+ },
+ "stairwells-atascocita-tx": {
+  "from": 0,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 6
+ },
+ "stairwells-humble-tx": {
+  "from": 0,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 4
+ },
+ "stairwells-kingwood-tx": {
+  "from": 3,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 6
+ },
+ "stairwells-northeast-houston": {
+  "from": 2,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 6
+ },
+ "stairwells-spring-tx": {
+  "from": 1,
+  "post": "blog-wobbly-stair-railing-what-to-check",
+  "to": 5
+ },
+ "wainscoting": {
+  "from": 0,
+  "post": "blog-types-of-wainscoting",
+  "to": 5
+ },
+ "wallpaper": {
+  "from": 0,
+  "post": "how-to-remove-wallpaper",
+  "to": 5
+ },
+ "wallpaper-atascocita-tx": {
+  "from": 0,
+  "post": "how-to-remove-wallpaper",
+  "to": 3
+ },
+ "wallpaper-humble-tx": {
+  "from": 1,
+  "post": "how-to-remove-wallpaper",
+  "to": 3
+ },
+ "wallpaper-kingwood-tx": {
+  "from": 2,
+  "post": "how-to-remove-wallpaper",
+  "to": 3
+ },
+ "wallpaper-northeast-houston": {
+  "from": 0,
+  "post": "how-to-remove-wallpaper",
+  "to": 5
+ },
+ "wallpaper-spring-tx": {
+  "from": 0,
+  "post": "how-to-remove-wallpaper",
+  "to": 3
+ }
+}
