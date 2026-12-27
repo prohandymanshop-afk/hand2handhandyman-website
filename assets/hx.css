@@ -277,3 +277,5 @@ html body .hx-ph p{padding-top:12px!important;position:relative;z-index:2}
 }
 .split .media .cap{background:none!important;text-shadow:0 1px 2px rgba(0,0,0,.95),0 0 12px rgba(0,0,0,.75)}
 .split .media .cap:before,.split .media .cap:after{display:none!important}
+.hx-top:has(+ .hx-hero) .hx-bk{display:none!important}
+@media(max-width:900px){.hx-top:has(+ .split) .hx-bk{display:none!important}}
