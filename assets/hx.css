@@ -146,3 +146,22 @@ html body wm-k{animation:none!important;transition:none!important}
 
 /* price-from-phone words sit clear of the photo */
 html body .hx-ph p{padding-top:12px!important;position:relative;z-index:2}
+
+/* Dec 26 night: no sliders. Every picture shows at once. */
+.hx-st{background:none;padding:14px 0 6px}
+.hx-sg{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:1400px;margin:0 auto;padding:0 18px}
+.hx-sg .hx-ad{display:block;margin:0!important;max-width:none!important;width:auto!important;border-radius:12px;overflow:hidden}
+.hx-sg img{display:block;width:100%;height:auto;aspect-ratio:1400/520}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1400px;margin:16px auto 34px;padding:0 18px;color:#fff;text-decoration:none}
+.tri figure{position:relative;margin:0;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.tri figure img{display:block;width:100%;height:100%;object-fit:cover}
+.tri figure::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(0deg,rgba(6,42,102,.75),rgba(6,42,102,0))}
+.tri figcaption{position:absolute;z-index:1;left:12px;right:12px;bottom:9px;font:800 clamp(17px,1.7vw,26px)/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;text-shadow:0 1px 4px rgba(0,0,0,.8)}
+.msr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0 26px}
+.msr.k1{grid-template-columns:1fr}.msr.k2,.msr.k4{grid-template-columns:1fr 1fr}
+.msr button{padding:0;border:0;background:none;cursor:zoom-in;position:relative;display:block;border-radius:12px;overflow:hidden;aspect-ratio:4/3}
+.msr.k1 button{aspect-ratio:16/9}
+.msr img{display:block;width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.hx-sg{padding:0 12px;gap:10px}.hx-sg .hx-ad:first-child,.hx-sg .hx-ad:last-child{grid-column:1/-1}.hx-sg img{aspect-ratio:1}
+.tri{grid-template-columns:1fr 1fr;gap:10px;padding:0 12px}.tri figure:first-child{grid-column:1/-1;aspect-ratio:16/10}
+.msr.k3,.msr.k5{grid-template-columns:1fr 1fr}.msr.k3 button:first-child,.msr.k5 button:first-child{grid-column:1/-1;aspect-ratio:16/9}}

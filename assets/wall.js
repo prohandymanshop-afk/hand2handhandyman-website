@@ -13,7 +13,7 @@ const lb=document.getElementById('lb');
 if(lb){
   const im=lb.querySelector('img');let list=[],i=0;
   const show=()=>{im.src=list[i].dataset.full;im.alt=list[i].querySelector('img').alt;lb.classList.add('on')};
-  document.querySelectorAll('.mason').forEach(g=>{const bs=[...g.querySelectorAll('button')];bs.forEach((b,k)=>b.addEventListener('click',()=>{list=bs;i=k;show()}))});
+  document.querySelectorAll('.mason,.msr').forEach(g=>{const bs=[...g.querySelectorAll('button')];bs.forEach((b,k)=>b.addEventListener('click',()=>{list=bs;i=k;show()}))});
   lb.querySelector('.x').addEventListener('click',()=>lb.classList.remove('on'));
   lb.querySelector('.p').addEventListener('click',()=>{i=(i-1+list.length)%list.length;show()});
   lb.querySelector('.n').addEventListener('click',()=>{i=(i+1)%list.length;show()});
