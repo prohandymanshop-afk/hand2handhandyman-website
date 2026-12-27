@@ -9,7 +9,7 @@ const GPASS = (process.env.GMAIL_APP_PASSWORD || process.env.gmail_app_password 
 
 const LABELS = {
   name: "Name", phone: "Phone", email: "Email", address: "Job address", message: "What needs fixing",
-  timeline: "When", preferred_date: "Preferred day", preferred_time: "Preferred time",
+  timeline: "When", preferred_date: "Preferred day", preferred_time: "Preferred time", heard_about: "How they heard about us",
 };
 
 function fileUrl(v) {
