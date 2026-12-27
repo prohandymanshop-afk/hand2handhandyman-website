@@ -206,3 +206,11 @@ html body .hx-ph p{padding-top:12px!important;position:relative;z-index:2}
 @media(max-width:520px){.rows{grid-template-columns:1fr}.rows a.wt{aspect-ratio:16/10}.rows a.wt b{font-size:16px!important}}
 .smap-m{background:#DCE8F8!important}
 .msr button[hidden]{display:none!important}.k1c{margin:-14px 0 22px}
+/* top of page: the picture is the whole background, header sits on it, one logo only */
+@media(max-width:900px){
+.hx-top:has(+ .split){position:absolute;top:0;left:0;right:0;z-index:6;background:none;border:0}
+.hx-top:has(+ .split) .hx-nm,.hx-top:has(+ .split) .hx-nm b{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 10px rgba(0,0,0,.65)}
+.hx-top:has(+ .split) .hx-tel{background:#fff}
+.hx-top:has(+ .split)+.split .media{height:420px}
+}
+@media(min-width:901px){.hx-top .hx-lo{display:none}}
