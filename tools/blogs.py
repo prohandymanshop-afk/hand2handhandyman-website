@@ -38,6 +38,7 @@ POOL = {
  'kitchens': ['blog-kitchen-remodel-what-order', 'blog-slow-leak-under-the-sink', 'how-to-replace-a-faucet', 'how-to-replace-a-garbage-disposal'],
  'painting': ['how-to-paint-a-room', 'how-to-paint-kitchen-cabinets'],
  'pool-chemical-service': ['blog-how-to-balance-pool-chemicals-humble'],
+ 'pressure-washing': ['blog-green-stuff-on-your-house'],
  'restoration': ['blog-water-and-storm-damage-restoration'],
  'rot-repair': ['blog-soft-wood-around-door-frame', 'blog-houston-humidity-home-checklist'],
  'senior-home-repair': ['blog-safer-home-for-aging-parents', 'blog-wobbly-stair-railing-what-to-check'],
