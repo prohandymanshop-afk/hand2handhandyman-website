@@ -283,3 +283,5 @@ html body .hx-ph p{padding-top:12px!important;position:relative;z-index:2}
 .hx-top:has(+ .hx-hero) .hx-tel{display:none!important}
 @media(max-width:900px){.hx-top:has(+ .split) .hx-tel{display:none!important}.hx-top:has(+ .hx-hero),.hx-top:has(+ .split){height:76px;margin-bottom:-76px}}
 .hx-top:has(+ .hx-hero) .hx-nm .hx-em,.hx-top:has(+ .hx-hero) .hx-nm .hx-em a{color:#FFC72C!important;font-weight:700;text-shadow:0 1px 2px #000,0 0 6px rgba(0,0,0,.95),0 0 12px rgba(0,0,0,.8)}
+.hx-wn img{object-position:50% 40%}
+.hx-wn span{background:linear-gradient(180deg,rgba(6,30,70,0),rgba(6,30,70,.55) 45%,rgba(6,30,70,.8))}
