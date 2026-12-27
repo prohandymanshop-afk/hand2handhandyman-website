@@ -214,3 +214,8 @@ html body .hx-ph p{padding-top:12px!important;position:relative;z-index:2}
 .hx-top:has(+ .split)+.split .media{height:420px}
 }
 @media(min-width:901px){.hx-top .hx-lo{display:none}}
+@media(max-width:900px){
+.hx-top:has(+ .split)+.split .media:has(img[src*="paint-can"]),.hx-top:has(+ .split)+.split .media:has(img[src*="painting-living"]){height:540px}
+.media .ms img[src*="paint-can"]{object-position:50% 12%!important}
+.media .ms img[src*="painting-living"]{object-position:50% 40%!important}
+}
