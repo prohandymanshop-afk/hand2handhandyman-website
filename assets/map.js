@@ -1,5 +1,5 @@
 /* service area map, drawn here so it shows everywhere: shop pin, shaded 30-mile area, town dots */
-window.addEventListener('DOMContentLoaded',function(){
+(function(){function M(){
   var el=document.getElementById('smap'); if(!el) return;
   var shop=[29.9792,-95.2553],W=640,H=400,S=6.6; /* S = pixels per mile */
   function xy(la,lo){return [W/2+(lo-shop[1])*59.9*S, H/2-(la-shop[0])*69.0*S]}
@@ -17,4 +17,5 @@ window.addEventListener('DOMContentLoaded',function(){
   h+='<text x="'+c[0]+'" y="'+(c[1]-44)+'" text-anchor="middle" font-size="13" font-weight="800" fill="#0A3D91">Our shop</text>';
   h+='</svg>';
   el.innerHTML=h;
-});
+}
+if(document.readyState!='loading')M();else document.addEventListener('DOMContentLoaded',M);})();
