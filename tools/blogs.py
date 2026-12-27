@@ -14,7 +14,7 @@ import re, os, sys, glob, json, html, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAP = os.path.join(ROOT, 'tools', 'page-blogs.json')
 EXT = ''
-CSS = '<link rel="stylesheet" href="assets/blogs.css?v=2">'
+CSS = '<link rel="stylesheet" href="assets/blogs.css?v=3">'
 SKIP = set()
 LATEST_ONLY = {'thanks', 'join-the-crew-thanks', 'privacy', 'blog', 'home-care-blog', 'handyman-blog', 'handyman-chronicles'}
 SIGNOFF = re.compile(r'^(Want us to take a look|Follow the directions that came with|Would you rather hand it off|How to$)|8455 Will Clayton', re.I)
@@ -47,6 +47,16 @@ POOL = {
 }
 GENERAL = ['blog-what-fits-in-a-half-day-handyman-visit', 'blog-how-to-write-a-honey-do-list', 'blog-spring-home-checklist-humble-tx', 'blog-houston-humidity-home-checklist', 'blog-after-the-storm-walk-around', 'blog-getting-a-home-ready-to-sell', 'blog-garage-into-usable-space', 'blog-why-your-door-sticks-in-summer', 'blog-nail-pops-and-hairline-cracks', 'blog-slow-leak-under-the-sink', 'blog-soft-wood-around-door-frame', 'blog-water-and-storm-damage-restoration', 'blog-bathroom-update-without-full-remodel', 'blog-safer-home-for-aging-parents', 'blog-is-a-home-care-plan-worth-it', 'blog-photos-for-a-faster-estimate', 'blog-veteran-owned-handyman-humble', 'blog-do-it-right-the-first-time', 'how-to-replace-a-faucet', 'how-to-fix-a-running-toilet', 'how-to-replace-a-garbage-disposal', 'how-to-patch-a-hole-in-drywall', 'how-to-fix-a-sagging-gate', 'how-to-frame-a-wall', 'how-to-caulk-a-bathtub']
 
+TEL, CALL, FLYER_FIRST = 'tel:+12818278048', 'Call 281-827-8048', False
+HALF = ('images/flyer-honey-do.jpg?v=2', 'Got a honey-do list?', 'The Honey-Do Half Day Special is $349 for up to 4 hours of labor. Residential only. Materials extra. All projects must be approved in advance.', 'handyman', 'Hand 2 Hand Handyman flyer: Honey-Do Half Day Special, $349 for up to 4 hours of labor, residential only. Call 281-827-8048.')
+FLIP = ('images/flyer-home-flippers.jpg', 'Flipping a house?', 'Hand us the list. We patch it, paint it, tile it and trim it, and get the house ready to show.', 'home-flippers', 'Hand 2 Hand Handyman flyer for house flippers: hand us the list. Call or text 281-827-8048.')
+MAIN = ('images/flyer.jpg', 'Our flyer.', 'Home repairs done right, plus apartment and building maintenance. Save it or send it to a friend.', 'services', 'Hand 2 Hand Handyman flyer with services and phone number 281-827-8048.')
+def flyer_pick(slug):
+    base = TOWN.sub('', slug)
+    if base in ('building-maintenance', 'restoration', 'about', 'crew', 'jobs', 'join-the-crew', 'join-the-crew-thanks', 'services', 'contact', 'privacy', 'thanks', 'pool-chemical-service', 'concrete', 'epoxy-tables') or 'pool' in slug or 'make-ready' in slug: return MAIN
+    if base in ('kitchens', 'bathrooms', 'cabinets', 'countertops', 'flooring', 'epoxy-floors', 'decks'): return (FLIP, MAIN)[sum(map(ord, slug)) % 2]
+    return (HALF, HALF, MAIN)[sum(map(ord, slug)) % 3]
+
 def article(s):
     i = s.find('<section class="art">'); j = s.find('</section>', i)
     return re.sub(r'<span class="eyebrow">.*?</span>', '', s[i:j], flags=re.S) if i > 0 else ''
@@ -60,7 +70,7 @@ def own_html(p, url, src, alt, first, rest, whole):
     im = '<img src="%s" alt="%s" loading="lazy" decoding="async">' % (src, alt) if src else ''
     more = '<details><summary>Read the rest</summary><div class="bspot-t">%s</div></details>' % rest if rest else ''
     tail = '' if whole else '<p class="bspot-a"><a href="%s">Open the full post</a></p>' % url
-    return '<section class="bspot" aria-label="Blog"><div class="bspot-w"><span>Straight from the crew</span><h2><a href="%s">%s</a></h2>%s<div class="bspot-t">%s</div>%s%s</div></section>' % (url, p['title'], im, first, more, tail)
+    return '<section class="bspot" aria-label="Blog"><div class="bspot-w"><span>Straight from the crew</span><h2><a href="%s">%s</a></h2>%s<div class="bspot-t">%s</div>%s%s<!--how--></div></section>' % (url, p['title'], im, first, more, tail)
 def latest_html(p, url, src, alt, cut):
     im = '<img src="%s" alt="%s" loading="lazy" decoding="async">' % (src, alt) if src else ''
     return '<section class="bnew" aria-label="Newest post"><div class="bspot-w">%s<div><span>New on the blog</span><h2><a href="%s">%s</a></h2><p>%s <a href="%s">Read more</a></p></div></div></section>' % (im, url, p['title'], cut, url)
@@ -68,12 +78,14 @@ def latest_html(p, url, src, alt, cut):
 POST = re.compile(r'(blog-|how-to-|handyman-story-|handyman-chronicles-)')
 TOWN = re.compile(r'-(atascocita-tx|humble-tx|kingwood-tx|northeast-houston|spring-tx|the-woodlands-tx)$')
 S1, E1, S2, E2 = '<!--page-blog-->', '<!--/page-blog-->', '<!--latest-blog-->', '<!--/latest-blog-->'
+S3, E3 = '<!--flyer-spot-->', '<!--/flyer-spot-->'
 
 def text(h): return html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', h))).strip()
 def words(h): return len(text(h).split())
 def link(slug): return slug + EXT
 
 def strip_spots(s):
+    s = re.sub(re.escape(S3) + r'.*?' + re.escape(E3) + r'\n?', '', s, flags=re.S)
     s = re.sub(re.escape(S1) + r'.*?' + re.escape(E1) + r'\n?', '', s, flags=re.S)
     return re.sub(re.escape(S2) + r'.*?' + re.escape(E2) + r'\n?', '', s, flags=re.S)
 
@@ -145,7 +157,16 @@ def page_spot(slug, m, posts, page):
     if sum(words(x) for x in blocks[k:]) < 40: k = len(blocks)
     src, alt = picture(p, page)
     whole = len(secs) == len(p['secs'])
-    return S1 + own_html(p, link(p['slug']), src, html.escape(alt or '', quote=True), inner(blocks[:k], slug), inner(blocks[k:], slug), whole) + E1 + '\n'
+    return S1 + own_html(p, link(p['slug']), src, html.escape(alt or '', quote=True), inner(blocks[:k], slug), inner(blocks[k:], slug), whole).replace('<!--how-->', how_links(slug, m['post'], posts)) + E1 + '\n'
+
+def how_links(slug, own, posts):
+    base = TOWN.sub('', slug); h = [x for x in POOL.get(base, []) if x.startswith('how-to-') and x != own and x in posts][:3]
+    return '<p class="bspot-how"><b>Do it yourself:</b> ' + ', '.join('<a href="%s">%s</a>' % (link(x), posts[x]['title']) for x in h) + '</p>' if h else ''
+
+def flyer_spot(slug, page):
+    if re.search(r'images/(flyer-(half|honey|home)|pro-handyman-flyer|flyer\.jpg)', page): return ''
+    src, h, txt, url, alt = flyer_pick(slug)
+    return S3 + '<section class="fspot" aria-label="Our flyer"><div class="fspot-w"><a href="%s"><img src="%s" width="1080" height="1350" loading="lazy" decoding="async" alt="%s"></a><div><h2>%s</h2><p>%s</p><a class="fspot-b" href="%s">%s</a></div></div></section>' % (url, src, alt, h, txt, TEL, CALL) + E3 + '\n'
 
 def latest_spot(p, page):
     t = p['text']; w = t.split()
@@ -174,6 +195,8 @@ def main():
         add = page_spot(slug, mp[slug], posts, s) if slug in mp else ''
         new = next(x for x in newest if x != slug and x != mp.get(slug, {}).get('post'))
         add += latest_spot(posts[new], s + add)
+        fl = flyer_spot(slug, s)
+        add = fl + add if FLYER_FIRST else add + fl
         at = place(slug, s)
         if at is None: missed.append(slug); continue
         s = s[:at] + add + s[at:]
