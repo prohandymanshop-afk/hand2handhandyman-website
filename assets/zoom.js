@@ -8,7 +8,7 @@
     ov=document.createElement('div');
     ov.setAttribute('role','dialog');ov.setAttribute('aria-label',alt||'Photo');
     ov.style.cssText='position:fixed;inset:0;z-index:99999;background:rgba(10,14,30,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;cursor:zoom-out';
-    var im=document.createElement('img');im.src=src;im.alt=alt||'';
+    var im=document.createElement('img');im.src=src.replace("images/c/","images/");im.alt=alt||'';
     im.style.cssText='max-width:100%;max-height:82vh;object-fit:contain;border-radius:12px;box-shadow:0 20px 50px rgba(0,0,0,.5)';
     ov.appendChild(im);
     if(cap){var c=document.createElement('div');c.textContent=cap;c.style.cssText='color:#fff;font:700 17px/1.4 sans-serif;margin-top:12px;text-align:center;max-width:720px';ov.appendChild(c);}

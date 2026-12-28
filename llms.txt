@@ -19,6 +19,7 @@
 - [Cabinets and Built-ins](https://hand2handhandyman.com/cabinets)
 - [Drywall](https://hand2handhandyman.com/drywall)
 - [Painting](https://hand2handhandyman.com/painting)
+- [Pressure Washing](https://hand2handhandyman.com/pressure-washing)
 - [Flooring and Tile](https://hand2handhandyman.com/flooring)
 - [Doors](https://hand2handhandyman.com/doors)
 - [Stairs and Railings](https://hand2handhandyman.com/stairwells)
@@ -30,6 +31,7 @@
 - [Epoxy Tables](https://hand2handhandyman.com/epoxy-tables)
 - [Wallpaper](https://hand2handhandyman.com/wallpaper)
 - [Building Maintenance](https://hand2handhandyman.com/building-maintenance): work orders and punch lists for property managers and businesses
+- [Home Flippers](https://hand2handhandyman.com/home-flippers): repairs and remodeling for house flippers and investors
 
 ## Service areas
 
