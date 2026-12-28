@@ -3,7 +3,9 @@
 
 1. The page's own blog: real text about that page's topic. It is picked once,
    saved in tools/page-blogs.json, and stays on that page for good.
-2. Latest blog: the opening of the newest post, whatever it is about.
+2. Latest blog: the newest post, whatever it is about.
+
+Both spots print the whole post on the page (Eric, Dec 28, 2026: "post the blog, not a link to the blog, for every page").
 
 After writing a new post (add its page, and its card on the blog page), run:
     python3 tools/blogs.py
@@ -14,7 +16,7 @@ import re, os, sys, glob, json, html, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAP = os.path.join(ROOT, 'tools', 'page-blogs.json')
 EXT = ''
-CSS = '<link rel="stylesheet" href="assets/blogs.css?v=3">'
+CSS = '<link rel="stylesheet" href="assets/blogs.css?v=4">'
 SKIP = set()
 LATEST_ONLY = {'thanks', 'join-the-crew-thanks', 'privacy', 'blog', 'home-care-blog', 'handyman-blog', 'handyman-chronicles'}
 SIGNOFF = re.compile(r'^(Want us to take a look|Follow the directions that came with|Would you rather hand it off|How to$)|8455 Will Clayton', re.I)
@@ -67,14 +69,12 @@ def place(slug, s):
     for a in ('<section class="say"',) if slug == 'index' else ('<section class="ctab"', '<footer class="sign"', '<footer', '</main>', '</body>'):
         i = s.rfind(a)
         if i > 0: return i
-def own_html(p, url, src, alt, first, rest, whole):
+def own_html(p, src, alt, body):
     im = '<img src="%s" alt="%s" loading="lazy" decoding="async">' % (src, alt) if src else ''
-    more = '<details><summary>Read the rest</summary><div class="bspot-t">%s</div></details>' % rest if rest else ''
-    tail = '' if whole else '<p class="bspot-a"><a href="%s">Open the full post</a></p>' % url
-    return '<section class="bspot" aria-label="Blog"><div class="bspot-w"><span>Straight from the crew</span><h2><a href="%s">%s</a></h2>%s<div class="bspot-t">%s</div>%s%s<!--how--></div></section>' % (url, p['title'], im, first, more, tail)
-def latest_html(p, url, src, alt, cut):
+    return '<section class="bspot" aria-label="Blog"><div class="bspot-w"><span>Straight from the crew</span><h2>%s</h2>%s<div class="bspot-t">%s</div><!--how--></div></section>' % (p['title'], im, body)
+def latest_html(p, src, alt, body):
     im = '<img src="%s" alt="%s" loading="lazy" decoding="async">' % (src, alt) if src else ''
-    return '<section class="bnew" aria-label="Newest post"><div class="bspot-w">%s<div><span>New on the blog</span><h2><a href="%s">%s</a></h2><p>%s <a href="%s">Read more</a></p></div></div></section>' % (im, url, p['title'], cut, url)
+    return '<section class="bspot bnew" aria-label="Newest post"><div class="bspot-w"><span>New on the blog</span><h2>%s</h2>%s<div class="bspot-t">%s</div></div></section>' % (p['title'], im, body)
 
 POST = re.compile(r'(blog-|how-to-|handyman-story-|handyman-chronicles-)')
 TOWN = re.compile(r'-(atascocita-tx|humble-tx|kingwood-tx|northeast-houston|spring-tx|the-woodlands-tx)$')
@@ -151,14 +151,9 @@ def inner(blocks, slug):
     return re.sub(r'<a [^>]*href="%s"[^>]*>(.*?)</a>' % re.escape(link(slug)), r'\1', o, flags=re.S)
 
 def page_spot(slug, m, posts, page):
-    p = posts[m['post']]; secs = p['secs'][m['from']:m['to']] or p['secs']
-    blocks = [x for c in secs for x in c]
-    n, k = 0, 0
-    while k < len(blocks) and (n < 85 or blocks[k - 1].startswith('<h')): n += words(blocks[k]); k += 1
-    if sum(words(x) for x in blocks[k:]) < 40: k = len(blocks)
-    src, alt = picture(p, page)
-    whole = len(secs) == len(p['secs'])
-    return S1 + own_html(p, link(p['slug']), src, html.escape(alt or '', quote=True), inner(blocks[:k], slug), inner(blocks[k:], slug), whole).replace('<!--how-->', how_links(slug, m['post'], posts)) + E1 + '\n'
+    """The whole post, written out on the page. Not a link to it."""
+    p = posts[m['post']]; src, alt = picture(p, page)
+    return S1 + own_html(p, src, html.escape(alt or '', quote=True), inner([x for c in p['secs'] for x in c], slug)).replace('<!--how-->', how_links(slug, m['post'], posts)) + E1 + '\n'
 
 def how_links(slug, own, posts):
     base = TOWN.sub('', slug); h = [x for x in POOL.get(base, []) if x.startswith('how-to-') and x != own and x in posts][:3]
@@ -169,12 +164,9 @@ def flyer_spot(slug, page):
     src, h, txt, url, alt = flyer_pick(slug)
     return S3 + '<section class="fspot" aria-label="Our flyer"><div class="fspot-w"><a href="%s"><img src="%s" width="1080" height="1350" loading="lazy" decoding="async" alt="%s"></a><div><h2>%s</h2><p>%s</p><a class="fspot-b" href="%s">%s</a></div></div></section>' % (url, src, alt, h, txt, TEL, CALL) + E3 + '\n'
 
-def latest_spot(p, page):
-    t = p['text']; w = t.split()
-    cut = ' '.join(w[:42]); m = re.search(r'^.*[.!?](?=\s|$)', cut)
-    cut = m.group(0) if m and len(m.group(0).split()) > 14 else cut.rstrip(',;:') + '...'
+def latest_spot(p, page, slug):
     src, alt = picture(p, page)
-    return S2 + latest_html(p, link(p['slug']), src, html.escape(alt or '', quote=True), html.escape(cut, quote=False)) + E2 + '\n'
+    return S2 + latest_html(p, src, html.escape(alt or '', quote=True), inner([x for c in p['secs'] for x in c], slug)) + E2 + '\n'
 
 def main():
     raw = {os.path.basename(f)[:-5]: open(f, encoding='utf8').read() for f in sorted(glob.glob(os.path.join(ROOT, '*.html')))}
@@ -195,7 +187,7 @@ def main():
         if slug in SKIP: continue
         add = page_spot(slug, mp[slug], posts, s) if slug in mp else ''
         new = next(x for x in newest if x != slug and x != mp.get(slug, {}).get('post'))
-        add += latest_spot(posts[new], s + add)
+        add += latest_spot(posts[new], s + add, slug)
         fl = flyer_spot(slug, s)
         add = fl + add if FLYER_FIRST else add + fl
         at = place(slug, s)
