@@ -49,9 +49,9 @@ POOL = {
 GENERAL = ['blog-what-fits-in-a-half-day-handyman-visit', 'blog-how-to-write-a-honey-do-list', 'blog-spring-home-checklist-humble-tx', 'blog-houston-humidity-home-checklist', 'blog-after-the-storm-walk-around', 'blog-getting-a-home-ready-to-sell', 'blog-garage-into-usable-space', 'blog-why-your-door-sticks-in-summer', 'blog-nail-pops-and-hairline-cracks', 'blog-slow-leak-under-the-sink', 'blog-soft-wood-around-door-frame', 'blog-water-and-storm-damage-restoration', 'blog-bathroom-update-without-full-remodel', 'blog-safer-home-for-aging-parents', 'blog-is-a-home-care-plan-worth-it', 'blog-photos-for-a-faster-estimate', 'blog-veteran-owned-handyman-humble', 'blog-do-it-right-the-first-time', 'how-to-replace-a-faucet', 'how-to-fix-a-running-toilet', 'how-to-replace-a-garbage-disposal', 'how-to-patch-a-hole-in-drywall', 'how-to-fix-a-sagging-gate', 'how-to-frame-a-wall', 'how-to-caulk-a-bathtub']
 
 TEL, CALL, FLYER_FIRST = 'tel:+12818278048', 'Call 281-827-8048', False
-HALF = ('images/flyer-honey-do.jpg?v=2', 'Got a honey-do list?', 'The Honey-Do Half Day Special is $349 for up to 4 hours of labor. Residential only. Materials extra. All projects must be approved in advance.', 'handyman', 'Hand 2 Hand Handyman flyer: Honey-Do Half Day Special, $349 for up to 4 hours of labor, residential only. Call 281-827-8048.')
+HALF = ('images/flyer-honey-do.jpg?v=trim', 'Got a honey-do list?', 'The Honey-Do Half Day Special is $349 for up to 4 hours of labor. Residential only. Materials extra. All projects must be approved in advance.', 'handyman', 'Hand 2 Hand Handyman flyer: Honey-Do Half Day Special, $349 for up to 4 hours of labor, residential only. Call 281-827-8048.')
 FLIP = ('images/flyer-home-flippers.jpg', 'Flipping a house?', 'Hand us the list. We patch it, paint it, tile it and trim it, and get the house ready to show.', 'home-flippers', 'Hand 2 Hand Handyman flyer for house flippers: hand us the list. Call or text 281-827-8048.')
-MAIN = ('images/flyer.jpg', 'Our flyer.', 'Home repairs done right, plus apartment and building maintenance. Save it or send it to a friend.', 'services', 'Hand 2 Hand Handyman flyer with services and phone number 281-827-8048.')
+MAIN = ('images/flyer.jpg?v=trim', 'Our flyer.', 'Home repairs done right, plus apartment and building maintenance. Save it or send it to a friend.', 'services', 'Hand 2 Hand Handyman flyer with services and phone number 281-827-8048.')
 def flyer_pick(slug):
     base = TOWN.sub('', slug)
     if base in ('building-maintenance', 'restoration', 'about', 'crew', 'jobs', 'join-the-crew', 'join-the-crew-thanks', 'services', 'contact', 'privacy', 'thanks', 'pool-chemical-service', 'concrete', 'epoxy-tables') or 'pool' in slug or 'make-ready' in slug: return MAIN
@@ -69,8 +69,8 @@ def place(slug, s):
         if i > 0: return i
 def own_html(p, url, src, alt, first, rest, whole):
     im = '<img src="%s" alt="%s" loading="lazy" decoding="async">' % (src, alt) if src else ''
-    more = '<details><summary>Read the rest</summary><div class="bspot-t">%s</div></details>' % rest if rest else ''
-    tail = '' if whole else '<p class="bspot-a"><a href="%s">Open the full post</a></p>' % url
+    more = ''  # short piece only; the full post lives on its own page
+    tail = '<p style="margin:12px 0 0"><a href="%s" style="font-weight:700">Read more</a></p>' % url if rest or not whole else ''
     return '<section class="bspot" aria-label="Blog"><div class="bspot-w"><span>Straight from the crew</span><h2><a href="%s">%s</a></h2>%s<div class="bspot-t">%s</div>%s%s<!--how--></div></section>' % (url, p['title'], im, first, more, tail)
 def latest_html(p, url, src, alt, cut):
     im = '<img src="%s" alt="%s" loading="lazy" decoding="async">' % (src, alt) if src else ''
