@@ -14,7 +14,7 @@ import re, os, sys, glob, json, html, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAP = os.path.join(ROOT, 'tools', 'page-blogs.json')
 EXT = ''
-CSS = '<link rel="stylesheet" href="assets/blogs.css?v=3">'
+CSS = '<link rel="stylesheet" href="assets/blogs.css?v=3" media="print" onload="this.media=\'all\'">'
 SKIP = set()
 LATEST_ONLY = {'thanks', 'join-the-crew-thanks', 'privacy', 'blog', 'home-care-blog', 'handyman-blog', 'handyman-chronicles'}
 SIGNOFF = re.compile(r'^(Want us to take a look|Follow the directions that came with|Would you rather hand it off|How to$)|8455 Will Clayton', re.I)
