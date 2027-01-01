@@ -70,11 +70,11 @@ def place(slug, s):
 def own_html(p, url, src, alt, first, rest, whole):
     im = '<img src="%s" alt="%s" loading="lazy" decoding="async">' % (src, alt) if src else ''
     more = ''  # short piece only; the full post lives on its own page
-    tail = '<p style="margin:12px 0 0"><a href="%s" style="font-weight:700">Read more</a></p>' % url if rest or not whole else ''
+    tail = '<p style="margin:12px 0 0"><a href="%s" style="font-weight:700">Read more<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%%);white-space:nowrap">: %s</span></a></p>' % (url, p['title']) if rest or not whole else ''
     return '<section class="bspot" aria-label="Blog"><div class="bspot-w"><span>Straight from the crew</span><h2><a href="%s">%s</a></h2>%s<div class="bspot-t">%s</div>%s%s<!--how--></div></section>' % (url, p['title'], im, first, more, tail)
 def latest_html(p, url, src, alt, cut):
     im = '<img src="%s" alt="%s" loading="lazy" decoding="async">' % (src, alt) if src else ''
-    return '<section class="bnew" aria-label="Newest post"><div class="bspot-w">%s<div><span>New on the blog</span><h2><a href="%s">%s</a></h2><p>%s <a href="%s">Read more</a></p></div></div></section>' % (im, url, p['title'], cut, url)
+    return '<section class="bnew" aria-label="Newest post"><div class="bspot-w">%s<div><span>New on the blog</span><h2><a href="%s">%s</a></h2><p>%s <a href="%s">Read more<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%%);white-space:nowrap">: %s</span></a></p></div></div></section>' % (im, url, p['title'], cut, url, p['title'])
 
 POST = re.compile(r'(blog-|how-to-|handyman-story-|handyman-chronicles-)')
 TOWN = re.compile(r'-(atascocita-tx|humble-tx|kingwood-tx|northeast-houston|spring-tx|the-woodlands-tx)$')
